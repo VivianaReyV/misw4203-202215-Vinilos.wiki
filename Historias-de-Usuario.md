@@ -1,0 +1,10 @@
+### Historias de usuario detalladas:
+
+[HU01](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU01) - Crear un álbum <br>
+HU02 - Crear un coleccionista <br>
+HU03 - Consultar catálogo de álbumes <br> 
+HU04 - Consultar la información detallada de un álbum  <br>
+HU05 - Consultar el listado de artistas  <br>
+HU06 - Consultar la información detallada de un artista  <br>
+HU07 - Consultar listado de coleccionistas  <br>
+HU08 - Consultar la información detallada de coleccionista 
