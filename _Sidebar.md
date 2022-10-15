@@ -1,4 +1,4 @@
-### Iteraciones
+### > Iteraciones
 * Inception
   * [Reglas de Trabajo](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reglas-de-Trabajo)
   * [Historias de Usuario](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Historias-de-Usuario)
