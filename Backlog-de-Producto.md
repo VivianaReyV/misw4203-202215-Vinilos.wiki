@@ -1,8 +1,19 @@
-Este backlog se encuentra priorizado segun la importancia y valor que genera al proyecto.
-En cada una de las historias se encuentran las tareas asociadas y a quien esatrian asignadas.
+Este backlog se encuentra priorizado segun la importancia y valor que genera al proyecto. <br>
+En cada una de las historias se encuentran las tareas asociadas y la persona a las que estarían asignadas.
 
-### HU03-Consultar catalogo de álbumes
-PHU:
+## Priorización:
+* HU03 - Consultar catalogo de álbumes
+* HU01 - Crear un álbum
+* HU04 - Consultar la información detallada de un álbum
+* HU05 - Consultar listado de artistas
+* HU06 - Consultar la información detallada de un artista
+* HU07 - Consultar listado de coleccionistas
+* HU08 - Consultar la información detallada de un coleccionista
+* HU02 - Crear un coleccionista
+
+## Tareas y estimación de cada historia de usuario:
+
+### HU03 - Consultar catalogo de álbumes (PHU: 8)
 
 | Tarea                                                  | Asignado a: |
 | ------------------------------------------------------ | ----------- |
@@ -13,8 +24,7 @@ PHU:
 | Implementación diseño de tarjeta/item álbum            | Erik Bernal |
 | Construcción grilla                                    | Erik Bernal |
 
-### HU01 - Crear un álbum
-PHU:
+### HU01 - Crear un álbum (PHU: 5)
 
 | Tarea                                                      | Asignado a: |
 | ---------------------------------------------------------- | ----------- |
@@ -26,8 +36,7 @@ PHU:
 | Consumo servicio de creación de álbum                      | Zaray Rey   |
 | Validación respuestas de error entregadas por el servicio  | Zaray Rey   |
 
-### HU04 - Consultar la información detallada de un álbum
-PHU:
+### HU04 - Consultar la información detallada de un álbum (PHU: 8)
 | Tarea                                                            | Asignado a: |
 | ---------------------------------------------------------------- | ----------- |
 | Consumo servicio relacionado a la información detallada de álbum |Lizeth Lopez |
@@ -35,7 +44,7 @@ PHU:
 | Construcción vista "Detalle álbum"                               |Lizeth Lopez |
 | Redirección a catalogo de álbumes                                |Lizeth Lopez |
 
-### HU05 - Consultar listado de artistas
+### HU05 - Consultar listado de artistas (PHU: 5)
 
 | Tarea                                                   | Asignado a: |
 | ------------------------------------------------------- | ----------- |
@@ -45,8 +54,8 @@ PHU:
 | Implementación diseño de tarjeta/item artista           |Jeyson Vega  |
 | Construcción grilla                                     |Jeyson Vega  |
 
-### HU06 - Consultar la información detallada de un artista
-PHU:
+### HU06 - Consultar la información detallada de un artista (PHU: 5)
+
 | Tarea                                                            | Asignado a: |
 | ---------------------------------------------------------------- | ----------- |
 | Consumo servicio relacionado a la información detallada de álbum |Lizeth Lopez |
@@ -56,8 +65,7 @@ PHU:
 | Consumo servicio - Lista de albumes por artista                  |Lizeth Lopez |
 | Listar albumes del artista                                       |Lizeth Lopez |
 
-### HU07 - Consultar listado de coleccionistas
-PHU:
+### HU07 - Consultar listado de coleccionistas (PHU: 8)
 | Tarea                                                         | Asignado a: |
 | ------------------------------------------------------------- | ----------- |
 | Consumo servicio relacionado a la consulta de coleccionistas  |Zaray Rey    |
@@ -66,7 +74,7 @@ PHU:
 | Implementación diseño de tarjeta/item coleccionista           |Zaray Rey    |
 | Construcción grilla                                           |Zaray Rey    |
 
-### HU08 - Consultar la información detallada de un coleccionista
+### HU08 - Consultar la información detallada de un coleccionista (PHU: 8)
 
 | Tarea                                                                       | Asignado a: |
 | --------------------------------------------------------------------------- | ----------- |
@@ -76,8 +84,8 @@ PHU:
 | Redirección a listado de coleccionistas                                     |Erik Bernal  |
 | Agregar botones para ver albumes y artistas favoritos                       |Erik Bernal  |
 
-### HU02 - Crear un coleccionista
-PHU:
+### HU02 - Crear un coleccionista (PHU: 5)
+
 | Tarea                                                             | Asignado a: |
 | ----------------------------------------------------------------- | ----------- |
 | Redirección desde botón "Agregar coleccionista/+"                 |Jeyson Vega  |
