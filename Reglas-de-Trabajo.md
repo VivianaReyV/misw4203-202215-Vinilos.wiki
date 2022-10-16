@@ -28,7 +28,8 @@
 
 
 ### Horarios de reuniones: 
+Se debe tener en cuenta que las reuniones pueden tomar 1 hora de tiempo, o más.
 
-Lunes:  8:00 pm.  (Lunes festivos puede cambiar el horario al Martes 8pm) 
+* Lunes:  8:00 pm.  (Lunes festivos puede cambiar el horario al Martes 8pm) 
 
-Sábado:  9:00 am (reunión no formal, para review) 
+* Sábado:  9:00 am (reunión no formal, para review) 
