@@ -1,3 +1,6 @@
+Este backlog se encuentra priorizado segun la importancia y valor que genera al proyecto.
+En cada una de las historias se encuentran las tareas asociadas y a quien esatrian asignadas.
+
 ### HU03-Consultar catalogo de álbumes
 PHU:
 
