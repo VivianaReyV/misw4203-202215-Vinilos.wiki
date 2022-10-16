@@ -4,3 +4,6 @@
 
 ### Fuente a utilizar: 
 roboto
+
+### Mockups
+https://www.figma.com/file/bzmjCvTvudk3ZiDyUuTupE/Untitled?node-id=0%3A1
