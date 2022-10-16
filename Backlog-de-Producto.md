@@ -18,11 +18,11 @@ Los mocks pertenecientes a cada historia de usuario se pueden encontrar en el de
 
 | Tarea                                                  | Asignado a: |
 | ------------------------------------------------------ | ----------- |
-| Consumo servicio relacionado a la consulta de álbumes  | Erik Bernal |
+| Consumo servicio relacionado a la consulta de álbumes  | Lizeth Lopez|
 | Construcción vista "Catalogo álbum"                    | Erik Bernal |
 | Implementaciónaction bar                               | Erik Bernal |
-| Redirección al catalogo de álbumes desde el action bar | Erik Bernal |
-| Implementación diseño de tarjeta/item álbum            | Erik Bernal |
+| Redirección al catalogo de álbumes desde el action bar | Lizeth Lopez|
+| Implementación diseño de tarjeta/item álbum            | Lizeth Lopez|
 | Construcción grilla                                    | Erik Bernal |
 
 ### HU01 - Crear un álbum (PHU: 5)
@@ -33,9 +33,9 @@ Los mocks pertenecientes a cada historia de usuario se pueden encontrar en el de
 | Construcción vista "Crear álbum"                           | Zaray Rey   |
 | Validación campos obligatorios                             | Zaray Rey   |
 | Notificaciones de error                                    | Zaray Rey   |
-| Redirección a catalogo de álbumes al finalizar la creación | Zaray Rey   |
-| Consumo servicio de creación de álbum                      | Zaray Rey   |
-| Validación respuestas de error entregadas por el servicio  | Zaray Rey   |
+| Redirección a catalogo de álbumes al finalizar la creación | Jeyson Vega |
+| Consumo servicio de creación de álbum                      | Jeyson Vega |
+| Validación respuestas de error entregadas por el servicio  | Jeyson Vega |
 
 ### HU04 - Consultar la información detallada de un álbum (PHU: 8)
 | Tarea                                                            | Asignado a: |
