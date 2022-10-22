@@ -1,6 +1,7 @@
 Este backlog se encuentra priorizado segun la importancia y valor que genera al proyecto. <br>
 En cada una de las historias se encuentran las tareas asociadas y la persona a las que estarían asignadas. <br>
-Los mocks pertenecientes a cada historia de usuario se pueden encontrar en el detalle de la misma. El diseño UX/UI completo se puede encontrar  [aquí](https://www.figma.com/file/bzmjCvTvudk3ZiDyUuTupE/Vinilos?node-id=0%3A1)
+Los mocks pertenecientes a cada historia de usuario se pueden encontrar en el detalle de la misma. <br> 
+El diseño UX/UI completo se puede encontrar  [**aquí**](https://www.figma.com/file/bzmjCvTvudk3ZiDyUuTupE/Vinilos?node-id=0%3A1)
 
 ## Priorización:
 * HU03 - Consultar catalogo de álbumes
