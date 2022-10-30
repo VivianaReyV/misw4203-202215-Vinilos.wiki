@@ -2,6 +2,7 @@
 ***
 * Inception
   * [Reglas de Trabajo](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reglas-de-Trabajo)
+  * [Flujo de trabajo](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Flujo-de-trabajo)
   * [Historias de Usuario](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Historias-de-Usuario)
   * [Backlog de Producto](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Backlog-de-Producto)
   * [Diseño UX/UI](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Dise%C3%B1o-UX-UI)
