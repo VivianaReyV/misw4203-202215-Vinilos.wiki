@@ -2,7 +2,7 @@
 
 ## Historias a desarrollar:
 
-### HU03 - Consultar catalogo de álbumes (PHU: 8)
+### [HU03](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU03) - Consultar catalogo de álbumes (PHU: 8)
 
 Tarea | Estimación tiempo | Asignado a:
 -- | -- | --
@@ -15,7 +15,7 @@ Construcción grilla |  -- | Erik Bernal
 
 
 
-### HU01 - Crear un álbum (PHU: 5)
+### [HU01](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU01) - Crear un álbum (PHU: 5)
 
 Tarea | Estimación tiempo | Asignado a:
 -- | -- | --
