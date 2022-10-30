@@ -1,5 +1,7 @@
 # Estrategia de pruebas aplicación móvil Vinilos 
 
+En el presente documento se encuentra la estrategia de pruebas propuesta para la aplicación Vinilos. En ella se encuentra la información general, la arquitectura de la aplicación, y las pruebas a realizar sobre la misma.
+
 ## 1. Aplicación bajo pruebas
 **1.1 Nombre de la aplicación:** Vinilos <br>
 **1.2 Versión:** 1.0 <br>
