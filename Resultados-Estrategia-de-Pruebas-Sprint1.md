@@ -1,0 +1,1 @@
+# Resultados obtenidos en el Sprint 1 de la implementación de pruebas planteada en la [Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Estrategia-de-Pruebas)
