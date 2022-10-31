@@ -6,12 +6,12 @@
 
 Tarea | Estimación tiempo | Asignado a:
 -- | -- | --
-Consumo servicio relacionado a la consulta de álbumes | -- | Lizeth Lopez
-Construcción vista "Catalogo álbum" |  -- | Erik Bernal
-Implementación action bar |  -- | Erik Bernal
-Redirección al catalogo de álbumes desde el action bar |  -- | Lizeth Lopez
-Implementación diseño de tarjeta/item álbum |  -- | Lizeth Lopez
-Construcción grilla |  -- | Erik Bernal
+Consumo servicio relacionado a la consulta de álbumes | 7h | Lizeth Lopez
+Construcción vista "Catalogo álbum" | 1h | Erik Bernal
+Implementación action bar | 4h | Erik Bernal
+Redirección al catalogo de álbumes desde el action bar | 1h | Lizeth Lopez
+Implementación diseño de tarjeta/item álbum | 3h | Lizeth Lopez
+Construcción grilla |  5h | Erik Bernal
 
 
 
@@ -19,13 +19,13 @@ Construcción grilla |  -- | Erik Bernal
 
 Tarea | Estimación tiempo | Asignado a:
 -- | -- | --
-Redirección desde botón "Agregar álbum/+" | -- | Zaray Rey
-Construcción vista "Crear álbum" | -- | Zaray Rey
-Validación campos obligatorios | -- | Zaray Rey
-Notificaciones de error | -- | Zaray Rey
-Redirección a catalogo de álbumes al finalizar la creación | -- | Jeyson Vega
-Consumo servicio de creación de álbum | -- | Jeyson Vega
-Validación respuestas de error entregadas por el servicio | -- | Jeyson Vega
+Redirección desde botón "Agregar álbum/+" | 3h | Zaray Rey
+Construcción vista "Crear álbum" | 5h | Zaray Rey
+Validación campos obligatorios | 3h | Zaray Rey
+Notificaciones de error | 6h | Zaray Rey
+Redirección a catalogo de álbumes al finalizar la creación | 2h | Jeyson Vega
+Consumo servicio de creación de álbum | 5h | Jeyson Vega
+Validación respuestas de error entregadas por el servicio | 3h | Jeyson Vega
 
 
 <br><br> El video de la grabación de la planning se puede encontrar aquí (enlace) 
