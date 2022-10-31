@@ -31,5 +31,3 @@ Validación respuestas de error entregadas por el servicio | 3h | Jeyson Vega
 
 1. Creación de las pruebas E2E para los escenarios requeridos para las HUs del sprint. (8h)
 2. Ejecución y reporte de las pruebas y errores de las pruebas. (3h)
-
-<br><br> El video de la grabación de la planning se puede encontrar aquí (enlace) 
