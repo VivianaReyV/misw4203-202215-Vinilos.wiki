@@ -30,7 +30,9 @@ En el presente documento se encuentra la estrategia de pruebas propuesta para la
 * Detectar defectos funcionales del sistema o sus componentes. 
 * Documentar las pruebas realizadas para registrar el funcionamiento alcanzado de la aplicación. 
 
-**2.2 Duración de las pruebas:** <br><br> _**PENDIENTE**_ <br><br>
+**2.2 Duración de las pruebas:** <br><br> 
+Sprint 1 →  11 horas 
+<br><br>
 **2.3 Presupuesto de pruebas:** <br><br>
 **2.3.1 Recursos humanos:** <br> La aplicación Vinilos es desarrollada por cuatro ingenieros con conocimientos en desarrollo y pruebas de software.  <br> Como recursos humanos, serán los mismos ingenieros quienes realicen las pruebas necesarias de la aplicación móvil Android. Cada ingeniero cuenta con una disponibilidad de 8 horas semanales para el desarrollo de funcionalidades, pruebas de estas y, pruebas de la aplicación como un sistema. <br><br>
 **2.3.2 Recursos computacionales:** <br>
@@ -45,13 +47,12 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 ![image](https://user-images.githubusercontent.com/98714816/198890646-38e35f64-2dd6-44ef-88d2-1110cc5abe8f.png)
 <br><br>
 **2.4  Tipos de pruebas:**
-* Pruebas de reconocimiento: Firebase Test Lab, por Google, y herramientas Open Source, como Droidbot, RIP e ITDroid. Test Lab, Droidbot y RIP son rippers puros 
 * Pruebas de extremo a extremo: Espresso Recorder 
-* Pruebas automatizadas: Pruebas de unidades y pruebas de instrumentación 
 * Pruebas de análisis estático: LINT 
 
 **2.5 Distribución de esfuerzo:** <br>
 
+![image](https://user-images.githubusercontent.com/98714816/198920764-79d00a1d-4684-412c-9924-1191f969e930.png)
 
 
 
