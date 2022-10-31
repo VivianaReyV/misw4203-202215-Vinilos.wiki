@@ -8,4 +8,4 @@ Con base en estos resultados, realizamos una retroalimentación de la cual podem
 ![image](https://user-images.githubusercontent.com/98714816/198918919-5edbbac7-456c-41ae-9fc8-7a9017c3a21a.png)
 <br><br>
 
-El video de la retroalimentación realizada se puede encontrar aquí (enlace).
+El video de la retroalimentación realizada se puede encontrar aquí ([enlace](https://uniandes-edu-co.zoom.us/rec/share/trQhpfUeavGMufUBELPFYeqpBvBZ-lcIMZkJCD197wj-X0iJI2W_V5GNKKfKqHnU.8W5xhsSGqGYcx1mF)).
