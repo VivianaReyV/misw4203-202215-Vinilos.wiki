@@ -27,5 +27,9 @@ Redirección a catalogo de álbumes al finalizar la creación | 2h | Jeyson Vega
 Consumo servicio de creación de álbum | 5h | Jeyson Vega
 Validación respuestas de error entregadas por el servicio | 3h | Jeyson Vega
 
+### Pruebas automatizadas de la iteración
+
+1. Creación de las pruebas E2E para los escenarios requeridos para las HUs del sprint. (8h)
+2. Ejecución y reporte de las pruebas y errores de las pruebas. (3h)
 
 <br><br> El video de la grabación de la planning se puede encontrar aquí (enlace) 
