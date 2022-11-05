@@ -11,6 +11,7 @@
   * [Retrospectiva Inception](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Retrospectiva-Inception)
 * Sprint 1
   * [Planeación del Sprint](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Planeación-del-Sprint1)
+  * [Arquitectura](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Arquitectura)
   * [Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Estrategia-de-Pruebas)
   * [Resultados Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Resultados-Estrategia-de-Pruebas-Sprint1)
 * Sprint 2
