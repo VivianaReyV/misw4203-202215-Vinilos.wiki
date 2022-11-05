@@ -20,7 +20,9 @@ En el presente documento se encuentra la estrategia de pruebas propuesta para la
 ![image](https://user-images.githubusercontent.com/98714816/198889692-02358cdd-d79f-4d42-9217-c8d58af724fe.png) <br>
 **1.6 Diagrama de clases:** <br>
 ![image](https://user-images.githubusercontent.com/98714816/198889934-57618fe0-ebaf-45b4-834e-26f8ac0804bd.png) <br>
-**1.7 Diagrama de paquetes:** <br><br> _**PENDIENTE**_ <br><br>
+**1.7 Diagrama de paquetes:** <br><br>
+![image](https://user-images.githubusercontent.com/98714816/200144526-dbbd7dd4-2a84-425b-bf35-6143c0550c14.png) <br>
+
 **1.8 Modelo de GUI – Mocks:** [Mocks Figma - Vinilos](https://www.figma.com/file/bzmjCvTvudk3ZiDyUuTupE/Vinilos?node-id=0%3A1) <br>
 
 ## 2. Contexto de la estrategia de pruebas: 
