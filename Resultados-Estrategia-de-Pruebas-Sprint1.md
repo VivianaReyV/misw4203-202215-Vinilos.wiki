@@ -3,6 +3,8 @@
 ## Evidencias de las pruebas manuales
 https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EpYqKYbvahVPjY5UzP53BIUB_BQS-eUkvvU_uISOPb39CA?e=xbByfi
 
+***
+
 ### [HU03 Consultar catálogo de albumes](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU03)
 
 #### Pruebas automatizadas con Espresso (Apis de automatización)
@@ -28,6 +30,15 @@ Emulador: <br>
 1. Verificación del ordenamiento de la lista, dependiendo de la creación del álbum para validar.
 2. Verificar que existan los items de la lista y sus detalles 
 3. Verificar que se muestre la imagen de portada en un item
+
+##### Android 12 (Snow cone): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EsPmdts7XQRKhF-b2JpF0H0BQ1zyyCImxe8CSHXTyMIpRA?e=zvS3lL)
+1. Verificación del ordenamiento de la lista, dependiendo de la creación del álbum para validar. **(Exitoso)**
+2. Verificar que existan los items de la lista y sus detalles **(Exitoso)**
+3. Verificar que se muestre la imagen de portada en un item **(Exitoso)**
+
+
+***
+
 
 ### [HU01 Crear un álbum](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU01)
 
@@ -61,3 +72,11 @@ Emulador: <br>
 4. Crear un álbum con los campos correctos cambiando el discografía del álbum.
 5. Crear un álbum con los campos correctos y una imagen de portada valida, verificando que aparezca en la lista de álbumes
 6. Crear un álbum con los campos correctos y una imagen de portada invalida, verificando que aparezca en la lista de álbumes la imagen por defecto
+
+##### Android 12 (Snow cone): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EmaJhpt4f6lFpOVpXwxmeYMBhgncOy0NGUeHPHJU_XKtyw?e=0qKge0)
+1. Crear un álbum con los campos correctos y verificar que sea creado y aparezca en la lista de álbumes. **(Exitoso con [issue reportado #92](https://github.com/VivianaReyV/misw4203-202215-Vinilos/issues/92))**
+2. Verificar que la opción decir atrás funcione antes de llenar el formulario. **(Exitoso)**
+3. Crear un álbum con los campos correctos cambiando el genero del álbum. **(Exitoso)**
+4. Crear un álbum con los campos correctos cambiando el discografía del álbum. **(Exitoso)**
+5. Crear un álbum con los campos correctos y una imagen de portada valida, verificando que aparezca en la lista de álbumes **(Exitoso)**
+6. Crear un álbum con los campos correctos y una imagen de portada invalida, verificando que aparezca en la lista de álbumes la imagen por defecto **(Exitoso)**
