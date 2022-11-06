@@ -18,6 +18,11 @@ Escenario 1: <br>
 Emulador: <br>
 ![image](https://user-images.githubusercontent.com/98656882/200153119-f92ad712-351a-486a-9651-a81bfe42e755.png)
 
+Escenario 2: <br>
+![image](https://user-images.githubusercontent.com/98656882/200154401-ad3b8435-0b64-405b-b362-1ea3ee2c1f66.png)
+<br>
+Emulador: <br>
+![image](https://user-images.githubusercontent.com/98656882/200154355-eab533e5-550b-4ff7-bf71-a2a00f71d91e.png)
 
 #### Pruebas manuales
 1. Verificación del ordenamiento de la lista, dependiendo de la creación del álbum para validar.
@@ -42,6 +47,12 @@ Escenario 1: <br>
 <br>
 Emulador: <br>
 ![image](https://user-images.githubusercontent.com/98656882/200153119-f92ad712-351a-486a-9651-a81bfe42e755.png)
+
+Escenario 2: <br>
+![image](https://user-images.githubusercontent.com/98656882/200154341-45a4277a-0eb7-4574-9928-893333941ec3.png)
+<br>
+Emulador: <br>
+![image](https://user-images.githubusercontent.com/98656882/200154355-eab533e5-550b-4ff7-bf71-a2a00f71d91e.png)
 
 #### Pruebas manuales
 1. Crear un álbum con los campos correctos y verificar que sea creado y aparezca en la lista de álbumes.
