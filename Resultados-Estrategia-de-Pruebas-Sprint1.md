@@ -5,4 +5,12 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/Ep
 
 ### Pruebas H03
 
+1. Navegación hasta la vista de la lista de catálogos, verificar su visualización **[Exitoso]**
+2. Verificar que el botón crear álbum exista en la vista del catálogo de albumes **[Exitoso]**
+
+### Pruebas H01
+
+1. Navegación hasta la vista "crear álbum".  **[Exitoso]**
+2. Crear un álbum con los campos correctos y verificar que sea creado.  **[Exitoso]**
+
 
