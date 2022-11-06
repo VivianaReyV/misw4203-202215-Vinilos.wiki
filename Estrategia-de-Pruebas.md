@@ -57,6 +57,7 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 #### Pruebas automatizadas con Espresso (Apis de automatización)
 1. Navegación hasta la vista de la lista de catálogos, verificar su visualización.
 2. Verificar que el botón crear álbum exista en la vista del catálogo de albumes
+3. Verificar que se muestre el item de álbum en el menú
 
 #### Pruebas manuales
 1. Verificación del ordenamiento de la lista, dependiendo de la creación del álbum para validar.
