@@ -9,7 +9,7 @@
   * [Modelo Conceptual](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Modelo-Conceptual)
   * [Infraestructura](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Infraestructura)
   * [Retrospectiva Inception](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Retrospectiva-Inception)
-  * [Reuniones semanales - Inception](reuniones-semanales-inception)
+  * [Reuniones semanales - Inception](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reuniones-Semanales---Inception)
 * Sprint 1
   * [Planeación del Sprint](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Planeación-del-Sprint1)
   * [Arquitectura](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Arquitectura)
