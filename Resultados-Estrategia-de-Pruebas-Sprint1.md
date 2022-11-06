@@ -31,11 +31,25 @@ Emulador: <br>
 2. Verificar que existan los items de la lista y sus detalles 
 3. Verificar que se muestre la imagen de portada en un item
 
-##### Android 12 (Snow cone): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EsPmdts7XQRKhF-b2JpF0H0BQ1zyyCImxe8CSHXTyMIpRA?e=zvS3lL)
+##### * Android 12 (Snow cone): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EsPmdts7XQRKhF-b2JpF0H0BQ1zyyCImxe8CSHXTyMIpRA?e=zvS3lL)
 1. Verificación del ordenamiento de la lista, dependiendo de la creación del álbum para validar. **(Exitoso)**
 2. Verificar que existan los items de la lista y sus detalles **(Exitoso)**
 3. Verificar que se muestre la imagen de portada en un item **(Exitoso)**
 
+##### * Android 11 (Red velvet cake): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Android-11%20(Red%20velvet%20cake)/[HU003](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Android-11%20(Red%20velvet%20cake)/HU003?csf=1&web=1&e=lahIac)?csf=1&web=1&e=lahIac)
+1. Verificación del ordenamiento de la lista, dependiendo de la creación del álbum para validar. **(Exitoso)**
+2. Verificar que existan los items de la lista y sus detalles **(Exitoso)**
+3. Verificar que se muestre la imagen de portada en un item **(Exitoso)**
+
+##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Android-10%20(Quince%20Tart)/[HU03](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Android-10%20(Quince%20Tart)/HU03?csf=1&web=1&e=YTPymJ)?csf=1&web=1&e=YTPymJ)
+1. Verificación del ordenamiento de la lista, dependiendo de la creación del álbum para validar. **(Exitoso)**
+2. Verificar que existan los items de la lista y sus detalles **(Exitoso)**
+3. Verificar que se muestre la imagen de portada en un item **(Exitoso)**
+
+##### * Emulador Android 5 (Lollipop): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Emulador-Android-5%20(Lollipop)/[HU003](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Emulador-Android-5%20(Lollipop)/HU003?csf=1&web=1&e=e30CMj)?csf=1&web=1&e=e30CMj)
+1. Verificación del ordenamiento de la lista, dependiendo de la creación del álbum para validar. **(Exitoso)**
+2. Verificar que existan los items de la lista y sus detalles **(Exitoso)**
+3. Verificar que se muestre la imagen de portada en un item **(Exitoso)**
 
 ***
 
@@ -73,7 +87,31 @@ Emulador: <br>
 5. Crear un álbum con los campos correctos y una imagen de portada valida, verificando que aparezca en la lista de álbumes
 6. Crear un álbum con los campos correctos y una imagen de portada invalida, verificando que aparezca en la lista de álbumes la imagen por defecto
 
-##### Android 12 (Snow cone): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EmaJhpt4f6lFpOVpXwxmeYMBhgncOy0NGUeHPHJU_XKtyw?e=0qKge0)
+##### * Android 12 (Snow cone): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EmaJhpt4f6lFpOVpXwxmeYMBhgncOy0NGUeHPHJU_XKtyw?e=0qKge0)
+1. Crear un álbum con los campos correctos y verificar que sea creado y aparezca en la lista de álbumes. **(Exitoso con [issue reportado #92](https://github.com/VivianaReyV/misw4203-202215-Vinilos/issues/92))**
+2. Verificar que la opción decir atrás funcione antes de llenar el formulario. **(Exitoso)**
+3. Crear un álbum con los campos correctos cambiando el genero del álbum. **(Exitoso)**
+4. Crear un álbum con los campos correctos cambiando el discografía del álbum. **(Exitoso)**
+5. Crear un álbum con los campos correctos y una imagen de portada valida, verificando que aparezca en la lista de álbumes **(Exitoso)**
+6. Crear un álbum con los campos correctos y una imagen de portada invalida, verificando que aparezca en la lista de álbumes la imagen por defecto **(Exitoso)**
+
+##### * Android 11 (Red velvet cake): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Android-11%20(Red%20velvet%20cake)/[HU001](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Android-11%20(Red%20velvet%20cake)/HU001?csf=1&web=1&e=8uR5Cv)?csf=1&web=1&e=8uR5Cv)
+1. Crear un álbum con los campos correctos y verificar que sea creado y aparezca en la lista de álbumes. **(Exitoso con [issue reportado #92](https://github.com/VivianaReyV/misw4203-202215-Vinilos/issues/92))**
+2. Verificar que la opción decir atrás funcione antes de llenar el formulario. **(Exitoso)**
+3. Crear un álbum con los campos correctos cambiando el genero del álbum. **(Exitoso)**
+4. Crear un álbum con los campos correctos cambiando el discografía del álbum. **(Exitoso)**
+5. Crear un álbum con los campos correctos y una imagen de portada valida, verificando que aparezca en la lista de álbumes **(Exitoso)**
+6. Crear un álbum con los campos correctos y una imagen de portada invalida, verificando que aparezca en la lista de álbumes la imagen por defecto **(Exitoso)**
+
+##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Android-10%20(Quince%20Tart)/[HU01](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Android-10%20(Quince%20Tart)/HU01?csf=1&web=1&e=Gdx5vF)?csf=1&web=1&e=Gdx5vF)
+1. Crear un álbum con los campos correctos y verificar que sea creado y aparezca en la lista de álbumes. **(Exitoso con [issue reportado #92](https://github.com/VivianaReyV/misw4203-202215-Vinilos/issues/92))**
+2. Verificar que la opción decir atrás funcione antes de llenar el formulario. **(Exitoso)**
+3. Crear un álbum con los campos correctos cambiando el genero del álbum. **(Exitoso)**
+4. Crear un álbum con los campos correctos cambiando el discografía del álbum. **(Exitoso)**
+5. Crear un álbum con los campos correctos y una imagen de portada valida, verificando que aparezca en la lista de álbumes **(Exitoso)**
+6. Crear un álbum con los campos correctos y una imagen de portada invalida, verificando que aparezca en la lista de álbumes la imagen por defecto **(Exitoso)**
+
+##### * Emulador Android 5 (Lollipop): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Emulador-Android-5%20(Lollipop)/[HU001](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Emulador-Android-5%20(Lollipop)/HU001?csf=1&web=1&e=r8QmLw)?csf=1&web=1&e=r8QmLw)
 1. Crear un álbum con los campos correctos y verificar que sea creado y aparezca en la lista de álbumes. **(Exitoso con [issue reportado #92](https://github.com/VivianaReyV/misw4203-202215-Vinilos/issues/92))**
 2. Verificar que la opción decir atrás funcione antes de llenar el formulario. **(Exitoso)**
 3. Crear un álbum con los campos correctos cambiando el genero del álbum. **(Exitoso)**
