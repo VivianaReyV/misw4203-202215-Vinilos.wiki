@@ -32,3 +32,9 @@ Adicionalmente, se incluyeron tareas de diseño, implementación y ejecución de
 | Redirección a listado de artistas                                |Lizeth Lopez |
 | Consumo servicio - Lista de albumes por artista                  |Erik Bernal |
 | Listar albumes del artista                                       |Jeyson Vega |
+
+
+### Pruebas automatizadas de la iteración
+
+1. Creación de las pruebas E2E para los escenarios requeridos para las HUs del sprint. (8h)
+2. Ejecución y reporte de las pruebas y errores de las pruebas. (3h)
