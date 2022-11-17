@@ -23,5 +23,8 @@
 * Sprint 2
   * [Planeación del Sprint](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Planeación-del-Sprint2)
   * [Reuniones semanales - Sprint 2](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reuniones-semanales---Segundo-sprint)
+  * [Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Estrategia-de-Pruebas)
+  * [Micro-Optimizaciones](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Micro-Optimizaciones)
+  * [Perfilamiento](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Perfilamiento)
 
 * Sprint 3
