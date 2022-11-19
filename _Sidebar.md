@@ -17,7 +17,7 @@
   * [Resultados Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Resultados-Estrategia-de-Pruebas-Sprint1)
   * [Reuniones semanales - Sprint 1](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reuniones-semanales---Primer-sprint)
   * [Retrospectiva Sprint 1](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Retrospectiva-Sprint-1)
-  * [Burndown chart](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Burndown-chart)
+  * [Burndown chart](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Burndown-chart-Sprint-1)
 
 
 * Sprint 2
