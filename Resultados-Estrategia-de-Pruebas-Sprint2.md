@@ -8,9 +8,25 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/Ep
 ### [HU04 Consultar la información detallada de un álbum](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU04)
 
 #### Pruebas automatizadas con Espresso (Apis de automatización)
-
+1. Navegación hasta la vista de detalle de álbum, verificar su visualización.
+2. Verificar que detalle de álbum contenga el título del álbum
+3. Verificar que detalle de álbum contenga una portada
 
 ##### Evidencias:
+
+Escenario 1: <br>
+<img width="236" alt="Screen Shot 2022-11-19 at 5 18 50 PM" src="https://user-images.githubusercontent.com/16799843/202873580-ef0a9a79-a8d7-456f-8d2b-33764bc39e22.png">
+<br>
+Emulador: <br>
+<img width="562" alt="Screen Shot 2022-11-19 at 6 29 15 PM" src="https://user-images.githubusercontent.com/16799843/202875604-85b7908d-3926-487d-b0c4-1bca1564c5a9.png">
+
+<br><br>
+
+Escenario 2: <br>
+<img width="561" alt="Screen Shot 2022-11-19 at 6 32 08 PM" src="https://user-images.githubusercontent.com/16799843/202875677-47a5bb00-9ea5-4f51-8077-bd748959da59.png">
+<br>
+Emulador: <br>
+<img width="244" alt="Screen Shot 2022-11-19 at 5 15 40 PM" src="https://user-images.githubusercontent.com/16799843/202873476-a5f527f6-5b86-4490-b7c8-bd247f6b23bb.png">
 
 
 #### Pruebas manuales
