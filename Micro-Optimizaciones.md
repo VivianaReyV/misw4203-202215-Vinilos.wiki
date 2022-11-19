@@ -18,10 +18,18 @@ Se implementa la librería Glide para optimización en caching de imágenes, par
 
 # Kotlin y Linting
 
-Se realizan ajustes de los errores encontrados en Android (Linting) y Kotling, inspeccionando el código.
+Se realizan ajustes de los errores encontrados en Android (Linting) y Kotling, inspeccionando el código. <br>
+Dentro de los principales ajustes realizados se encuentran:
+* Eliminación de archivos, recursos y elementos innecesarios
+* Eliminación de objetos y llamados que no se estaban utilizando
+* Corrección de tipos de medidas y tamaños que se deben utilizar según parámetros (texto, márgenes, etc)
+* Eliminar código y declaraciones redundantes
 
-![image](https://user-images.githubusercontent.com/98714816/202818273-6c5d1f82-8dc1-40e2-a5bb-80bb4c6536d1.png)
-![image](https://user-images.githubusercontent.com/98714816/202818314-5414dbd0-900a-4b61-ab0d-ee33905868d1.png)
+| Antes |
+| ----- |
+| ![image](https://user-images.githubusercontent.com/98714816/202818273-6c5d1f82-8dc1-40e2-a5bb-80bb4c6536d1.png) |
+| Después |
+| ![image](https://user-images.githubusercontent.com/98714816/202818314-5414dbd0-900a-4b61-ab0d-ee33905868d1.png) |
 
 <br><br>
 
