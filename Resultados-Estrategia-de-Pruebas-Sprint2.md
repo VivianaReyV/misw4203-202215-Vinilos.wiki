@@ -40,6 +40,20 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/Ep
 
 ##### Evidencias:
 
+Escenario 1: <br>
+
+<br>
+Emulador: <br>
+<img width="236" alt="Screen Shot 2022-11-19 at 5 18 50 PM" src="https://user-images.githubusercontent.com/16799843/202873580-ef0a9a79-a8d7-456f-8d2b-33764bc39e22.png">
+<br><br>
+
+Escenario 2: <br>
+<img width="562" alt="Screen Shot 2022-11-19 at 5 16 39 PM" src="https://user-images.githubusercontent.com/16799843/202873511-2dab206f-90db-4499-9b69-8d27da9af00a.png">
+<br>
+Emulador: <br>
+<img width="244" alt="Screen Shot 2022-11-19 at 5 15 40 PM" src="https://user-images.githubusercontent.com/16799843/202873476-a5f527f6-5b86-4490-b7c8-bd247f6b23bb.png">
+
+
 
 #### Pruebas manuales
 1. Verificación del ordenamiento de la lista, dependiendo de la creación del artista para validar.
