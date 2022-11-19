@@ -38,6 +38,8 @@ Dentro de los principales ajustes realizados se encuentran:
 Usando la opción de desarrollador "Depurar exceso de GPU" se identifican y optimizan diferentes secciones de la aplicación: 
 [https://github.com/VivianaReyV/misw4203-202215-Vinilos/pull/101](https://github.com/VivianaReyV/misw4203-202215-Vinilos/pull/101)
 
+Se pueden ver los vídeos completos de esta validación (antes y después) [aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EkA48dxxoqBGmPoWlCixbQ4BSUjhMmqIKc8bMtH8Mwhx7A?e=n5QYfg). No se sube aquí mismo por limitaciones de tamaño.
+
 | Antes | Después |
 | --- | ----------- |
 | Header | Title |
