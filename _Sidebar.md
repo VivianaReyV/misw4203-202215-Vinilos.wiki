@@ -12,7 +12,7 @@
   * [Reuniones semanales - Inception](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reuniones-Semanales---Inception)
 * Sprint 1
   * [Planeación del Sprint](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Planeación-del-Sprint1)
-  * [Arquitectura](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Arquitectura)
+  * [Arquitectura](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Arquitectura2)
   * [Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Estrategia-de-Pruebas)
   * [Resultados Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Resultados-Estrategia-de-Pruebas-Sprint1)
   * [Reuniones semanales - Sprint 1](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reuniones-semanales---Primer-sprint)
