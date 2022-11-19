@@ -73,7 +73,7 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 3. Verificar que se muestre el ítem de artistas en el menú
 
 #### Pruebas manuales
-1. Verificación del ordenamiento de la lista, dependiendo de la creación del artista para validar.
+1. Verificación del ordenamiento de la lista, por nombre, de forma descendiente.
 2. Verificar que existan los ítems de la lista y sus detalles 
 3. Verificar que se muestre la imagen de portada en un ítem
 
