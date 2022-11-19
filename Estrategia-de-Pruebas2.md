@@ -69,7 +69,8 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 
 #### Pruebas automatizadas con Espresso (Apis de automatización)
 1. Navegación hasta la vista de la lista de artistas, verificar su visualización
-2. Verificar que se muestre el ítem de artistas en el menú
+2. Verificar que el botón crear artista exista en la vista del catálogo de artistas
+3. Verificar que se muestre el ítem de artistas en el menú
 
 #### Pruebas manuales
 1. Verificación del ordenamiento de la lista, dependiendo de la creación del artista para validar.
