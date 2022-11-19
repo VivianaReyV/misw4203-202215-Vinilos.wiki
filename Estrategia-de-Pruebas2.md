@@ -4,7 +4,7 @@ En el presente documento se encuentra la estrategia de pruebas propuesta para la
 
 ## 1. Aplicación bajo pruebas
 **1.1 Nombre de la aplicación:** Vinilos <br>
-**1.2 Versión:** 1.0 <br>
+**1.2 Versión:** 2.0 <br>
 **1.3 Descripción:** Vinilos es una aplicación móvil que permite a un coleccionista guardar sus preferencias de álbumes musicales y artistas. Mediante el flujo de la aplicación es posible listar los álbumes, artistas y coleccionistas junto con el detalle de cada uno. También existen las funcionalidades de crear álbumes y coleccionistas. <br>
 **1.4 Funcionalidades core:**
 * Listar coleccionistas 
@@ -16,7 +16,7 @@ En el presente documento se encuentra la estrategia de pruebas propuesta para la
 * Crear coleccionista 
 * Crear álbum 
 
-**1.5 Arquitectura de la aplicación:** [Arquitectura App Vinilos](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Arquitectura) <br>
+**1.5 Arquitectura de la aplicación:** [Arquitectura App Vinilos](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Arquitectura2) <br>
 **1.6 Modelo de GUI – Mocks:** [Mocks Figma - Vinilos](https://www.figma.com/file/bzmjCvTvudk3ZiDyUuTupE/Vinilos?node-id=0%3A1) <br>
 
 ## 2. Contexto de la estrategia de pruebas: 
@@ -27,7 +27,7 @@ En el presente documento se encuentra la estrategia de pruebas propuesta para la
 * Documentar las pruebas realizadas para registrar el funcionamiento alcanzado de la aplicación. 
 
 **2.2 Duración de las pruebas:** <br><br> 
-Sprint 1 →  11 horas 
+Sprint 2 →  12 horas 
 <br><br>
 **2.3 Presupuesto de pruebas:** <br><br>
 **2.3.1 Recursos humanos:** <br> La aplicación Vinilos es desarrollada por cuatro ingenieros con conocimientos en desarrollo y pruebas de software.  <br> Como recursos humanos, serán los mismos ingenieros quienes realicen las pruebas necesarias de la aplicación móvil Android. Cada ingeniero cuenta con una disponibilidad de 8 horas semanales para el desarrollo de funcionalidades, pruebas de estas y, pruebas de la aplicación como un sistema. <br><br>
@@ -51,36 +51,6 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 ![image](https://user-images.githubusercontent.com/98714816/198920764-79d00a1d-4684-412c-9924-1191f969e930.png)
 
 ## Distribución de pruebas por HUs
-
-### [HU03 Consultar catálogo de albumes](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU03)
-
-#### Pruebas automatizadas con Espresso (Apis de automatización)
-1. Navegación hasta la vista de la lista de catálogos, verificar su visualización.
-2. Verificar que el botón crear álbum exista en la vista del catálogo de albumes
-3. Verificar que se muestre el item de álbum en el menú
-
-#### Pruebas manuales
-1. Verificación del ordenamiento de la lista, dependiendo de la creación del álbum para validar.
-2. Verificar que existan los items de la lista y sus detalles 
-3. Verificar que se muestre la imagen de portada en un item
-
-### [HU01 Crear un álbum](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU01)
-#### Pruebas automatizadas con Espresso (Apis de automatización)
-1. Navegación hasta la vista "crear álbum".
-2. Crear un álbum con los campos correctos y verificar que sea creado.
-3. Intentar crear un álbum sin nombre.
-4. Intentar crear un álbum sin descripción.
-5. Intentar crear un álbum sin fecha de lanzamiento.
-6. Intentar crear un álbum con formato invalido de fecha de lanzamiento.
-7. Intentar crear un álbum sin portada.
-
-#### Pruebas manuales
-1. Crear un álbum con los campos correctos y verificar que sea creado y aparezca en la lista de álbumes.
-2. Verificar que la opción decir atrás funcione antes de llenar el formulario.
-3. Crear un álbum con los campos correctos cambiando el genero del álbum.
-4. Crear un álbum con los campos correctos cambiando el discografía del álbum.
-5. Crear un álbum con los campos correctos y una imagen de portada valida, verificando que aparezca en la lista de álbumes
-6. Crear un álbum con los campos correctos y una imagen de portada invalida, verificando que aparezca en la lista de álbumes la imagen por defecto
 
 ### [HU04 Consultar la información detallada de un álbum](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU04)
 
@@ -119,4 +89,6 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una
 4. Verificar que al tocar la flecha de atrás regrese a la lista de artistas
 
+### Nota
+Pruebas de humo: Validación de las funcionalidades principales construidas en la versión anterior del sistema.
 
