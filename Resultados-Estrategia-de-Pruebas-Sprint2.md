@@ -157,7 +157,7 @@ Emulador: <br>
 3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una **(Exitoso)**
 4. Verificar que al tocar la flecha de atrás regrese a la lista de artistas **(Exitoso)**
 
-##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/[Android-10](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/Android-10?csf=1&web=1&e=dfb8Ax)?csf=1&web=1&e=dfb8Ax)
+##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/[Android-10](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/Android-10?csf=1&web=1&e=3RhG8h)?csf=1&web=1&e=3RhG8h)
 1. Verificar que la información mostrada del artista coincida con el artista seleccionado en la lista **(Exitoso)**
 2. Verificar que se visualice el nombre del artista y su descripción **(Exitoso)**
 3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una **(Exitoso)**
