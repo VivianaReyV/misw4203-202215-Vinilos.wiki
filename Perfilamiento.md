@@ -69,3 +69,8 @@ Dispositivo | Sin micro-optimizaciones | Con micro-optimizaciones |
 |Xiaomi 2107113SG|CPU|![image](https://user-images.githubusercontent.com/98714816/202885883-52f2012d-9d87-4c81-8d32-fa2e3a94d5f5.png)|![image](https://user-images.githubusercontent.com/98714816/202885933-7d2f3a1c-0bc7-415a-a306-41b66b5b3fbf.png)|
 |Xiaomi 2107113SG|Memoria|![image](https://user-images.githubusercontent.com/98714816/202885899-b047c18b-1cb7-4d8a-afe7-0c079e31c4fe.png)|![image](https://user-images.githubusercontent.com/98714816/202885953-a0e9b1b3-addf-4291-a9f6-b9ae4d8e0b8e.png)|
 |Xiaomi 2107113SG|Energía|![image](https://user-images.githubusercontent.com/98714816/202885907-2d485d7c-06a5-49ed-9b5f-866c6c901459.png)|![image](https://user-images.githubusercontent.com/98714816/202885972-2f6b32cc-b5c5-43b4-b7ff-47e5201e6e23.png)|
+
+<br><br>
+
+> ### _NOTA_
+_Si desea obtener más detalle de alguna imagen, puede abrirla en una nueva pestaña para cargarla en mejor tamaño_
