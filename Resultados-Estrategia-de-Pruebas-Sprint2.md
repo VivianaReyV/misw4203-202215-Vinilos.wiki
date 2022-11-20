@@ -20,7 +20,6 @@ Escenario 1: <br>
 Emulador: <br>
 <img width="236" alt="Screen Shot 2022-11-19 at 5 18 50 PM" src="https://user-images.githubusercontent.com/16799843/202873580-ef0a9a79-a8d7-456f-8d2b-33764bc39e22.png">
 <br><br>
-
 Escenario 2: <br>
 <img width="561" alt="Screen Shot 2022-11-19 at 6 32 08 PM" src="https://user-images.githubusercontent.com/16799843/202875677-47a5bb00-9ea5-4f51-8077-bd748959da59.png">
 <br>
@@ -61,7 +60,6 @@ Escenario 1: <br>
 Emulador: <br>
 <img width="236" alt="Screen Shot 2022-11-19 at 5 18 50 PM" src="https://user-images.githubusercontent.com/16799843/202873580-ef0a9a79-a8d7-456f-8d2b-33764bc39e22.png">
 <br><br>
-
 Escenario 2: <br>
 <img width="562" alt="Screen Shot 2022-11-19 at 5 16 39 PM" src="https://user-images.githubusercontent.com/16799843/202873511-2dab206f-90db-4499-9b69-8d27da9af00a.png">
 <br>
@@ -99,13 +97,11 @@ Emulador: <br>
 ##### Evidencias:
 
 Escenario 1: <br>
-
+<img width="564" alt="Screen Shot 2022-11-19 at 7 15 59 PM" src="https://user-images.githubusercontent.com/16799843/202876685-cd044bf5-5c40-4ca7-b0a8-9762c44cbb96.png">
 <br>
 Emulador: <br>
 <img width="236" alt="Screen Shot 2022-11-19 at 5 18 50 PM" src="https://user-images.githubusercontent.com/16799843/202873580-ef0a9a79-a8d7-456f-8d2b-33764bc39e22.png">
-
 <br><br>
-
 Escenario 2: <br>
 <img width="560" alt="Screen Shot 2022-11-19 at 7 00 12 PM" src="https://user-images.githubusercontent.com/16799843/202876446-af8d7c10-d93f-44b3-965d-eebc5072b094.png">
 <br>
