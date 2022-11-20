@@ -40,7 +40,7 @@ Emulador: <br>
 3. Verificar que se muestre la imagen de portada del álbum o una imagen por defecto en caso de no tener una
 4. Verificar que al tocar la flecha de atrás regrese a la lista de álbumes
 
-##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:v:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/Android-10/[HU04.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/Android-10/HU04.mp4?csf=1&web=1&e=8f2dQa)?csf=1&web=1&e=8f2dQa)
+##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EnuAO6GySzVPi6RxrRVf2ZgBcFsMXrrA4MLcVZFnkUvNpQ?e=CPcyHG)
 1. Verificar que la información mostrada del álbum coincida con el álbum seleccionado en la lista **(Exitoso)**
 2. Verificar que se visualice el nombre del álbum, la fecha de lanzamiento, el género al que pertenece, la discografía a la que pertenece y la descripción del álbum **(Exitoso)**
 3. Verificar que se muestre la imagen de portada del álbum o una imagen por defecto en caso de no tener una **(Exitoso)**
@@ -103,7 +103,7 @@ Emulador: <br>
 2. Verificar que existan los ítems de la lista y sus detalles **(Exitoso)**
 3. Verificar que se muestre la imagen de portada en un ítem **(Exitoso)**
 
-##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/[Android-10](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/Android-10?csf=1&web=1&e=dfb8Ax)?csf=1&web=1&e=dfb8Ax)
+##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EnuAO6GySzVPi6RxrRVf2ZgBcFsMXrrA4MLcVZFnkUvNpQ?e=CPcyHG)
 1. Verificación del ordenamiento de la lista, por nombre en orden descendente. **(Exitoso)**
 2. Verificar que existan los ítems de la lista y sus detalles **(Exitoso)**
 3. Verificar que se muestre la imagen de portada en un ítem **(Exitoso)**
@@ -157,7 +157,7 @@ Emulador: <br>
 3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una **(Exitoso)**
 4. Verificar que al tocar la flecha de atrás regrese a la lista de artistas **(Exitoso)**
 
-##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/[Android-10](https://uniandes-my.sharepoint.com/:f:/r/personal/lc_lopezs12_uniandes_edu_co/Documents/Moviles-Sprint1-Evidencia-Pruebas/Sprint2/Android-10?csf=1&web=1&e=3RhG8h)?csf=1&web=1&e=3RhG8h)
+##### * Android 10 (Quince tart): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EnuAO6GySzVPi6RxrRVf2ZgBcFsMXrrA4MLcVZFnkUvNpQ?e=CPcyHG)
 1. Verificar que la información mostrada del artista coincida con el artista seleccionado en la lista **(Exitoso)**
 2. Verificar que se visualice el nombre del artista y su descripción **(Exitoso)**
 3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una **(Exitoso)**
