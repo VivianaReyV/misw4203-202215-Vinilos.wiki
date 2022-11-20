@@ -1,13 +1,8 @@
-#### A continuación se presentan los perfiles tomados a la aplicación Vinilos en dos momentos:
+#### A continuación se presentan los perfiles tomados a la aplicación Vinilos en dos momentos y su respectiva comparación:
 1. Sin haber realizado micro-optimizaciones
 2. Con micro-optimizaciones implementadas
 
-#### La navegación de la página se presenta de la siguiente manera:
-* Perfil de la aplicación sin micro-optimizaciones
-* Perfil de la aplicación con micro-optimizaciones
-* Comparación de los dos perfiles
-* Detalle del perfil sin micro-optimizaciones
-* Detalle del perfil con micro-optimizaciones
+<br>
 
 ## Sin micro-optimizaciones:
 ![image](https://user-images.githubusercontent.com/98714816/202875738-d6e7c2e0-8b65-49ae-badb-ee97084bb784.png) <br>
