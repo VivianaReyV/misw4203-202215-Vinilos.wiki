@@ -5,10 +5,12 @@
 <br>
 
 ## Sin micro-optimizaciones:
+#### (Emulador Pixel 6 API 22)
 ![image](https://user-images.githubusercontent.com/98714816/202875738-d6e7c2e0-8b65-49ae-badb-ee97084bb784.png) <br>
 
 
 ## Con micro-optimizaciones:
+#### (Emulador Pixel 6 API 22)
 ![image](https://user-images.githubusercontent.com/98714816/202874905-c6ba5e27-c0ed-4bf9-945b-ffd6720cf323.png) <br>
 
 
@@ -56,12 +58,15 @@ Para el caso del consumo de energía con micro-optimizaciones se presentan más 
 ## Detalle CPU, memoria y energía sin micro-optimizaciones:
 
 #### CPU:
+#### (Emulador Pixel 6 API 22)
 ![image](https://user-images.githubusercontent.com/98714816/202875270-013895eb-30c8-4298-8ccf-40dc3baa4311.png) <br>
 
 #### Memoria:
+#### (Emulador Pixel 6 API 22)
 ![image](https://user-images.githubusercontent.com/98714816/202875285-caa05fed-91e0-4320-b85c-944cd5a5c2f6.png) <br>
 
 #### Energía:
+#### (Emulador Pixel 6 API 22)
 ![image](https://user-images.githubusercontent.com/98714816/202875295-edc3ce47-af6d-4557-a66f-9683675ce801.png)
 
 <br>
@@ -69,11 +74,14 @@ Para el caso del consumo de energía con micro-optimizaciones se presentan más 
 ## Detalle CPU, memoria y energía con micro-optimizaciones:
 
 #### CPU:
+#### (Emulador Pixel 6 API 22)
 ![image](https://user-images.githubusercontent.com/98714816/202874953-86cb8789-5c77-43bd-90c0-24a76adb3867.png) <br>
 
 #### Memoria:
+#### (Emulador Pixel 6 API 22)
 ![image](https://user-images.githubusercontent.com/98714816/202874971-66038bf7-7dd6-4924-9b74-426a8ad10a05.png) <br>
 
 #### Energía:
+#### (Emulador Pixel 6 API 22)
 ![image](https://user-images.githubusercontent.com/98714816/202874999-32c8f4c7-9363-4303-88d7-22903fd3861b.png) <br>
 
