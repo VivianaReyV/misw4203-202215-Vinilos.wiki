@@ -88,7 +88,6 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 1. Verificar que la información mostrada del artista coincida con el artista seleccionado en la lista 
 2. Verificar que se visualice el nombre del artista y su descripción
 3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una
-4. Verificar que al tocar la flecha de atrás regrese a la lista de artistas
 
 ### Nota
 Pruebas de humo: Validación de las funcionalidades principales construidas en la versión anterior del sistema.
