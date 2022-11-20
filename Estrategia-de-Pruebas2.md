@@ -25,9 +25,10 @@ En el presente documento se encuentra la estrategia de pruebas propuesta para la
 * Realizar pruebas de interfaz gráfica a la aplicación móvil Android. 
 * Detectar defectos funcionales del sistema o sus componentes. 
 * Documentar las pruebas realizadas para registrar el funcionamiento alcanzado de la aplicación. 
+* Evaluar el mejoramiento de performance de la aplicación tras realizar micro-optimizaciones a la misma.
 
 **2.2 Duración de las pruebas:** <br><br> 
-Sprint 2 →  12 horas 
+Sprint 2 →  14 horas 
 <br><br>
 **2.3 Presupuesto de pruebas:** <br><br>
 **2.3.1 Recursos humanos:** <br> La aplicación Vinilos es desarrollada por cuatro ingenieros con conocimientos en desarrollo y pruebas de software.  <br> Como recursos humanos, serán los mismos ingenieros quienes realicen las pruebas necesarias de la aplicación móvil Android. Cada ingeniero cuenta con una disponibilidad de 8 horas semanales para el desarrollo de funcionalidades, pruebas de estas y, pruebas de la aplicación como un sistema. <br><br>
@@ -45,6 +46,7 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 **2.4  Tipos de pruebas:**
 * Pruebas de extremo a extremo: Espresso Recorder 
 * Pruebas de análisis estático: LINT 
+* Pruebas de desempeño
 
 **2.5 Distribución de esfuerzo:** <br>
 
@@ -90,6 +92,17 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una
 4. Verificar que al tocar la flecha de atrás regrese a la lista de artistas
 
-### Nota
-Pruebas de humo: Validación de las funcionalidades principales construidas en la versión anterior del sistema.
+ *** 
+
+## Pruebas de desempeño:
+Para la realización de pruebas de desempeño se ejecutan perfilamientos de la aplicación en dos momentos y se ejecuta un análisis comparativo que permita evidenciar los cambios en cuanto a progreso del rendimiento de la aplicación:
+1. Antes de implementar micro-optimizaciones a la aplicación
+2. Después de implementar micro-optimizaciones a la aplicación
+
+Las micro-optimizaciones implementadas se encuentran [aquí](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Micro-Optimizaciones).  En base a estas micro-optimizaciones se espera encontrar mejoras notorias en el desempeño de la aplicación que incluyan disminución de consumo de memoria y energía, y aumento de rendimiento de la CPU.
+
+<br><br>
+
+> ### _Nota_
+_Pruebas de humo: Validación de las funcionalidades principales construidas en la versión anterior del sistema._
 
