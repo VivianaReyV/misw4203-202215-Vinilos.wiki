@@ -15,11 +15,10 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/Ep
 ##### Evidencias:
 
 Escenario 1: <br>
-<img width="236" alt="Screen Shot 2022-11-19 at 5 18 50 PM" src="https://user-images.githubusercontent.com/16799843/202873580-ef0a9a79-a8d7-456f-8d2b-33764bc39e22.png">
+<img width="562" alt="Screen Shot 2022-11-19 at 6 29 15 PM" src="https://user-images.githubusercontent.com/16799843/202875604-85b7908d-3926-487d-b0c4-1bca1564c5a9.png">
 <br>
 Emulador: <br>
-<img width="562" alt="Screen Shot 2022-11-19 at 6 29 15 PM" src="https://user-images.githubusercontent.com/16799843/202875604-85b7908d-3926-487d-b0c4-1bca1564c5a9.png">
-
+<img width="236" alt="Screen Shot 2022-11-19 at 5 18 50 PM" src="https://user-images.githubusercontent.com/16799843/202873580-ef0a9a79-a8d7-456f-8d2b-33764bc39e22.png">
 <br><br>
 
 Escenario 2: <br>
@@ -93,8 +92,26 @@ Emulador: <br>
 
 #### Pruebas automatizadas con Espresso (Apis de automatización)
 
+1. Navegación hasta la vista de detalle de artista, verificar su visualización.
+2. Verificar que detalle del artista contenga el nombre del artista
+3. Verificar que detalle del artista contenga una portada 
 
 ##### Evidencias:
+
+Escenario 1: <br>
+
+<br>
+Emulador: <br>
+<img width="236" alt="Screen Shot 2022-11-19 at 5 18 50 PM" src="https://user-images.githubusercontent.com/16799843/202873580-ef0a9a79-a8d7-456f-8d2b-33764bc39e22.png">
+
+<br><br>
+
+Escenario 2: <br>
+<img width="560" alt="Screen Shot 2022-11-19 at 7 00 12 PM" src="https://user-images.githubusercontent.com/16799843/202876446-af8d7c10-d93f-44b3-965d-eebc5072b094.png">
+<br>
+Emulador: <br>
+<img width="244" alt="Screen Shot 2022-11-19 at 5 15 40 PM" src="https://user-images.githubusercontent.com/16799843/202873476-a5f527f6-5b86-4490-b7c8-bd247f6b23bb.png">
+
 
 
 #### Pruebas manuales
