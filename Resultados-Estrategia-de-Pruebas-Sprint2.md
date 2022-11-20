@@ -5,6 +5,13 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/Ep
 
 ***
 
+## Reporte del perfilamiento de la app
+https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Perfilamiento
+<br> <br>
+Tras realizar el reporte de perfilamiento de la aplicación Vinilos, es posible concluir que las [micro-optimizaciones](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Micro-Optimizaciones) realizadas en cuanto a corrutinas, inclusión de librerías para caching de imágenes, ajustes de código en kotling y linting, y modificaciones de mejoramiento de GPU desarrollan un papel importante en la construcción y mejoramiento de desempeño de la aplicación puesto que reduce exceso de recursos permitiendo una ejecución fiable, eficiente y amena de la misma.
+
+***
+
 ### [HU04 Consultar la información detallada de un álbum](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU04)
 
 #### Pruebas automatizadas con Espresso (Apis de automatización)
@@ -151,4 +158,4 @@ Emulador: <br>
 4. Verificar que al tocar la flecha de atrás regrese a la lista de artistas **(Exitoso)**
 
 
-> **_NOTA:_** Los vídeos de evidencia se dejan en una carpeta compartida debido a las limitaciones de carga de archivos en github.
+> **_NOTA:_** Los vídeos de evidencia de las pruebas manuales se dejan en una carpeta compartida debido a las limitaciones de carga de archivos en github.
