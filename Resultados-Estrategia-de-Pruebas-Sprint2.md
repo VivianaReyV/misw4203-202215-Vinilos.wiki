@@ -39,11 +39,19 @@ Emulador: <br>
 3. Verificar que se muestre la imagen de portada del álbum o una imagen por defecto en caso de no tener una **(Exitoso)**
 4. Verificar que al tocar la flecha de atrás regrese a la lista de álbumes **(Exitoso)**
 
-##### * Android 11 (Red velvet cake): 
+##### * Android 11 (Red velvet cake): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EovCIOAVQEFOpLcqqQmNOvoBaGUI_UAOn30pMDm9QI-FTA?e=RK9h6N)
+1. Verificar que la información mostrada del álbum coincida con el álbum seleccionado en la lista **(Exitoso)**
+2. Verificar que se visualice el nombre del álbum, la fecha de lanzamiento, el género al que pertenece, la discografía a la que pertenece y la descripción del álbum **(Exitoso)**
+3. Verificar que se muestre la imagen de portada del álbum o una imagen por defecto en caso de no tener una **(Exitoso)**
+4. Verificar que al tocar la flecha de atrás regrese a la lista de álbumes **(Exitoso)**
 
 ##### * Android 10 (Quince tart): 
 
-##### * Emulador Android 5 (Lollipop): 
+##### * Emulador Android 5 (Lollipop): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EmwKeU7H3gVJjTdAapFeqBkBDN2dT1g-kJ7qt8chvoAJfQ?e=85fbZE)
+1. Verificar que la información mostrada del álbum coincida con el álbum seleccionado en la lista **(Exitoso)**
+2. Verificar que se visualice el nombre del álbum, la fecha de lanzamiento, el género al que pertenece, la discografía a la que pertenece y la descripción del álbum **(Exitoso)**
+3. Verificar que se muestre la imagen de portada del álbum o una imagen por defecto en caso de no tener una **(Exitoso)**
+4. Verificar que al tocar la flecha de atrás regrese a la lista de álbumes **(Exitoso)**
 
 ***
 
@@ -74,15 +82,21 @@ Emulador: <br>
 3. Verificar que se muestre la imagen de portada en un ítem
 
 ##### * Android 12 (Snow cone): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/Essr0vf79IdKpXEAwFD3m8EBYVoBaXZ_9BVX8cXk_Sj7Ww?e=zWh6hN)
-1. Verificación del ordenamiento de la lista, dependiendo de la creación del artista para validar. **(Exitoso)**
+1. Verificación del ordenamiento de la lista, por nombre en orden descendente. **(Exitoso)**
 2. Verificar que existan los ítems de la lista y sus detalles **(Exitoso)**
 3. Verificar que se muestre la imagen de portada en un ítem **(Exitoso)**
 
-##### * Android 11 (Red velvet cake): 
+##### * Android 11 (Red velvet cake): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EpBT6yssuxxDhhzhoN9pM3UBQvooqIZ-AYXGVkA69pMCwg?e=wXYUE3)
+1. Verificación del ordenamiento de la lista, por nombre en orden descendente. **(Exitoso)**
+2. Verificar que existan los ítems de la lista y sus detalles **(Exitoso)**
+3. Verificar que se muestre la imagen de portada en un ítem **(Exitoso)**
 
 ##### * Android 10 (Quince tart): 
 
-##### * Emulador Android 5 (Lollipop): 
+##### * Emulador Android 5 (Lollipop): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/Er37AmVpJelHg6hzvFdaRo4B96PHlG6RwCVhs_ALZpCmmg?e=WichE4)
+1. Verificación del ordenamiento de la lista, por nombre en orden descendente. **(Exitoso)**
+2. Verificar que existan los ítems de la lista y sus detalles **(Exitoso)**
+3. Verificar que se muestre la imagen de portada en un ítem **(Exitoso)**
 
 ***
 
@@ -122,11 +136,19 @@ Emulador: <br>
 3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una **(Exitoso)**
 4. Verificar que al tocar la flecha de atrás regrese a la lista de artistas **(Exitoso)**
 
-##### * Android 11 (Red velvet cake): 
+##### * Android 11 (Red velvet cake): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EqJyE7Il_HZKhO9pf3z4anEBkgkshQedOrBtauFfM-m2Eg?e=acd1Xl)
+1. Verificar que la información mostrada del artista coincida con el artista seleccionado en la lista **(Exitoso)**
+2. Verificar que se visualice el nombre del artista y su descripción **(Exitoso)**
+3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una **(Exitoso)**
+4. Verificar que al tocar la flecha de atrás regrese a la lista de artistas **(Exitoso)**
 
 ##### * Android 10 (Quince tart): 
 
-##### * Emulador Android 5 (Lollipop): 
+##### * Emulador Android 5 (Lollipop): [Evidencia aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EpTphGQ5MhhIjxTmBalmzlsBKZuDbI-RSdKRDNNTDL0vmw?e=IhyDuF)
+1. Verificar que la información mostrada del artista coincida con el artista seleccionado en la lista **(Exitoso)**
+2. Verificar que se visualice el nombre del artista y su descripción **(Exitoso)**
+3. Verificar que se muestre la imagen de portada del artista o una imagen por defecto en caso de no tener una **(Exitoso)**
+4. Verificar que al tocar la flecha de atrás regrese a la lista de artistas **(Exitoso)**
 
 
 > **_NOTA:_** Los vídeos de evidencia se dejan en una carpeta compartida debido a las limitaciones de carga de archivos en github.
