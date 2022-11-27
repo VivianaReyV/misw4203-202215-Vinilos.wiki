@@ -54,13 +54,11 @@ En la siguiente tabla, se presenta un antes y un después de la aplicación, y u
   <tr>
     <td>Coleccionista: Lista y detalle</td>
     <td><a href="">Ver</a></td>
-    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204158899-7ab8e48e-0962-459e-86a9-f826ce29ab03.mp4">Ver</a></td>
   </tr>
 <tr>
     <td>Coleccionista: Crear</td>
     <td><a href="">Ver</a></td>
-    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204159151-b5fa32bb-557d-43b6-a962-65a5de8c5e09.mp4">Ver</a></td>
   </tr>
 </table>
-
-
