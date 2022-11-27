@@ -33,32 +33,32 @@ En la siguiente tabla, se presenta un antes y un después de la aplicación, y u
   </tr>
   <tr>
     <td>Home y menú</td>
-    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204159709-be127bad-d1ea-4cfc-a61d-25279ecfd641.mp4">Ver</a></td>
     <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Albúm: Lista y detalle</td>
-    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204159711-54c99c30-8ea7-4846-8b78-8de281512e46.mp4">Ver</a></td>
     <td><a href="https://user-images.githubusercontent.com/16799843/204158201-02ca48f4-0dc8-4b2d-9362-b3df2093bd88.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Albúm: Crear</td>
-    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204159781-a3dd9f98-27f9-475f-8570-6f1178b437c5.mp4">Ver</a></td>
     <td><a href="https://user-images.githubusercontent.com/16799843/204158535-5b17df6f-6054-4cfa-88fb-7f59736bd3ae.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Artista: Lista y detalle</td>
-    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204159836-c527432d-166d-4bc5-8a79-f74d72348f35.mp4">Ver</a></td>
     <td><a href="https://user-images.githubusercontent.com/16799843/204158719-69443bae-edf0-42cf-8963-854acd2996ec.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Coleccionista: Lista y detalle</td>
-    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204160035-16e46984-45cd-46b6-9e51-cf9fd4a42cd5.mp4">Ver</a></td>
     <td><a href="https://user-images.githubusercontent.com/16799843/204158899-7ab8e48e-0962-459e-86a9-f826ce29ab03.mp4">Ver</a></td>
   </tr>
-<tr>
+  <tr>
     <td>Coleccionista: Crear</td>
-    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204160080-cf8e51cd-6a15-496e-8d8a-3eca0ae90a89.mp4">Ver</a></td>
     <td><a href="https://user-images.githubusercontent.com/16799843/204159151-b5fa32bb-557d-43b6-a962-65a5de8c5e09.mp4">Ver</a></td>
   </tr>
 </table>
