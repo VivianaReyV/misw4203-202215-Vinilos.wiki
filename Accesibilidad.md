@@ -1,4 +1,7 @@
+Con el fin de mejorar la accesibilidad de la aplicación, utilizamos la aplicación **Prueba de accesibilidad** y revisamos una a una las diferentes pantallas siguiendo el flujo de todas las historias de usuarios implementadas en el MVP. <br><br>
+Esta aplicación identifica y retorna un reporte de acciones a realizar para mejorar la accesibilidad de la aplicación (tamaños, contrastes de color, etc). A partir de este reporte, se ajustó el código y se realizaron pruebas hasta alcanzar un reporte sin más cambios requeridos. <br>
 
+En la siguiente tabla, se presenta un antes y un después de la aplicación, y un resumen de los ajustes para cada pantalla: <br>
 
 | Antes | Después | Ajustes |
 | ----- | ------- |----|
