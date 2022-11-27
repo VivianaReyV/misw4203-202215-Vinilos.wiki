@@ -18,3 +18,49 @@ En la siguiente tabla, se presenta un antes y un después de la aplicación, y u
 |![12  Collector created 1](https://user-images.githubusercontent.com/16799843/204151221-07890bd0-b654-484d-87db-de143b9648ee.png)|![12  Collector created 2](https://user-images.githubusercontent.com/16799843/204151222-45957e52-fc6d-4b5a-8f2a-a7a8b587ca32.png)| * El contraste de la imagen por defecto, contraste del header, y propiedad de layout para permitir que el texto crezca se ajustaron en un paso anterior.|
 
 > **_NOTA:_** Adicionalmente, se realizaron pruebas con la aplicación **Talkback** en las cuales se puede observar la mejoría en la navegación identificando los diferentes elementos por voz. Antes de realizar los ajustes, no se podía reconocer muchos de los elementos ya que no tenían descripciones asignadas ni relación entre labels y campos de texto editables, entre otros. Se relaciona un vídeo adjunto (IMPORTANTE: EL VIDEO SE ENCUENTRA EN OTRA RUTA PORQUE GITHUB NO PERMITE CARGARLO AQUÍ POR LIMITACIONES DE TAMAÑO LO CUAL SE SALE DE NUESTRO CONTROL)
+
+### Talkback
+
+
+<table>
+  <tr>
+    <th colspan="3">Talkback demo</th>
+  </tr>
+  <tr>
+    <th>Pantalla</th>
+    <th>Antes</th>
+    <th>Después</th>
+  </tr>
+  <tr>
+    <td>Home y menú</td>
+    <td>Carrot</td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4" target="_blank">Ver</a></td>
+  </tr>
+  <tr>
+    <td>Albúm: Lista y detalle</td>
+    <td>Carrot</td>
+    <td>Carrot</td>
+  </tr>
+  <tr>
+    <td>Albúm: Crear</td>
+    <td>Carrot</td>
+    <td>Carrot</td>
+  </tr>
+  <tr>
+    <td>Artista: Lista y detalle</td>
+    <td>Carrot</td>
+    <td>Carrot</td>
+  </tr>
+  <tr>
+    <td>Coleccionista: Lista y detalle</td>
+    <td>Carrot</td>
+    <td>Carrot</td>
+  </tr>
+<tr>
+    <td>Coleccionista: Crear</td>
+    <td>Carrot</td>
+    <td>Carrot</td>
+  </tr>
+</table>
+
+
