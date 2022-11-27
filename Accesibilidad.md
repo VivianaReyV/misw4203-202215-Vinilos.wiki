@@ -16,11 +16,12 @@ En la siguiente tabla, se presenta un antes y un después de la aplicación, y u
 |![10  Collector detail 1](https://user-images.githubusercontent.com/16799843/204151216-3a064acc-bba3-4ec6-94f2-1af1f4a14a7b.png)|![10  Collector detail 2](https://user-images.githubusercontent.com/16799843/204151218-c35b5cbd-0fb7-473a-bb47-16d405f386ac.png)| * Se cambia imagen por defecto por una con mayor contraste <br> * Se cambia color del label "Artistas favoritos" para incrementar el contraste <br> * El contraste del header se ajustó en un paso anterior |
 |![11  Collector create 1](https://user-images.githubusercontent.com/16799843/204151219-d081db9e-292e-449c-902b-eefa063803af.png)|![11  Collector create 2](https://user-images.githubusercontent.com/16799843/204151220-db572623-f186-412b-a9cc-0e6294295fc1.png)| * Se ajustan text views para permitir que el texto crezca y se asigna una altura mínima de 48dp. <br> * Se incluye atributo labelFor para relacionar los editText con su correspondiente label. <br> * El contraste del header se ajustó en un paso anterior |
 |![12  Collector created 1](https://user-images.githubusercontent.com/16799843/204151221-07890bd0-b654-484d-87db-de143b9648ee.png)|![12  Collector created 2](https://user-images.githubusercontent.com/16799843/204151222-45957e52-fc6d-4b5a-8f2a-a7a8b587ca32.png)| * El contraste de la imagen por defecto, contraste del header, y propiedad de layout para permitir que el texto crezca se ajustaron en un paso anterior.|
+<br>
 
-> **_NOTA:_** Adicionalmente, se realizaron pruebas con la aplicación **Talkback** en las cuales se puede observar la mejoría en la navegación identificando los diferentes elementos por voz. Antes de realizar los ajustes, no se podía reconocer muchos de los elementos ya que no tenían descripciones asignadas ni relación entre labels y campos de texto editables, entre otros. Se relaciona un vídeo adjunto (IMPORTANTE: EL VIDEO SE ENCUENTRA EN OTRA RUTA PORQUE GITHUB NO PERMITE CARGARLO AQUÍ POR LIMITACIONES DE TAMAÑO LO CUAL SE SALE DE NUESTRO CONTROL)
+## Talkback:
+Se realizaron pruebas manuales con la aplicación **Talkback** en las cuales se puede observar la mejoría en la navegación identificando los diferentes elementos por voz. Antes de realizar los ajustes, no se podía reconocer muchos de los elementos ya que no tenían descripciones asignadas ni relación entre labels y campos de texto editables, entre otros. <br><br>
 
-### Talkback
-
+En la siguiente tabla puede encontrar un link de vídeos cargados en github con la visualización del antes y el después de la navegación asistida por voz para las diferentes pantallas de la aplicación.
 
 <table>
   <tr>
