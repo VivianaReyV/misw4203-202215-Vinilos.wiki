@@ -35,4 +35,5 @@
   * [Reuniones semanales - Sprint 2](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reuniones-semanales---Tercer-sprint)
   * [Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Estrategia-de-Pruebas3)
   * [Resultados Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Resultados-Estrategia-de-Pruebas-Sprint3)
+  * [Accesibilidad](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Accesibilidad)
 
