@@ -28,6 +28,7 @@
   * [Resultados Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Resultados-Estrategia-de-Pruebas-Sprint2)
   * [Micro-Optimizaciones](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Micro-Optimizaciones)
   * [Perfilamiento](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Perfilamiento)
+  * [Retrospectiva Sprint 2](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Retrospectiva-Sprint-2)
   * [Burndown chart](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Burndown-chart-Sprint-2)
 
 * Sprint 3
