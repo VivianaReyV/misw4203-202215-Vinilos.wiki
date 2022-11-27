@@ -33,33 +33,33 @@ En la siguiente tabla, se presenta un antes y un después de la aplicación, y u
   </tr>
   <tr>
     <td>Home y menú</td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="">Ver</a></td>
     <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Albúm: Lista y detalle</td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204158201-02ca48f4-0dc8-4b2d-9362-b3df2093bd88.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Albúm: Crear</td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204158535-5b17df6f-6054-4cfa-88fb-7f59736bd3ae.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Artista: Lista y detalle</td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204158719-69443bae-edf0-42cf-8963-854acd2996ec.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Coleccionista: Lista y detalle</td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="">Ver</a></td>
+    <td><a href="">Ver</a></td>
   </tr>
 <tr>
     <td>Coleccionista: Crear</td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="">Ver</a></td>
+    <td><a href="">Ver</a></td>
   </tr>
 </table>
 
