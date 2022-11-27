@@ -33,33 +33,33 @@ En la siguiente tabla, se presenta un antes y un después de la aplicación, y u
   </tr>
   <tr>
     <td>Home y menú</td>
-    <td>Carrot</td>
-    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4" target="_blank">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Albúm: Lista y detalle</td>
-    <td>Carrot</td>
-    <td>Carrot</td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Albúm: Crear</td>
-    <td>Carrot</td>
-    <td>Carrot</td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Artista: Lista y detalle</td>
-    <td>Carrot</td>
-    <td>Carrot</td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
   </tr>
   <tr>
     <td>Coleccionista: Lista y detalle</td>
-    <td>Carrot</td>
-    <td>Carrot</td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
   </tr>
 <tr>
     <td>Coleccionista: Crear</td>
-    <td>Carrot</td>
-    <td>Carrot</td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
+    <td><a href="https://user-images.githubusercontent.com/16799843/204157678-fbf295aa-f02c-434e-b5fc-bc6108b35092.mp4">Ver</a></td>
   </tr>
 </table>
 
