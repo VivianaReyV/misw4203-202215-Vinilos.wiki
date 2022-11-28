@@ -34,7 +34,7 @@
 * Sprint 3
   * [Planeación del Sprint](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Planeación-del-Sprint3)
   * [Arquitectura](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Arquitectura3)
-  * [Reuniones semanales - Sprint 2](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reuniones-semanales---Tercer-sprint)
+  * [Reuniones semanales - Sprint 3](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reuniones-semanales---Tercer-sprint)
   * [Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Estrategia-de-Pruebas3)
   * [Resultados Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Resultados-Estrategia-de-Pruebas-Sprint3)
   * [Accesibilidad](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Accesibilidad)
