@@ -11,7 +11,19 @@ Diagrama de clases base entregado por TSDC para la construcción de la aplicaci�
 
 ## Diagrama de paquetes
 
-![image](https://user-images.githubusercontent.com/98714816/204183203-ea1c159c-1f79-4fed-9716-5c2e2372d46a.png)
+Diagrama con los paquetes y clases construidas hasta el Sprint 3. A medida que vaya creciendo la aplicación se irá modificando el diagrama teniendo en cuenta las clases que se van agregando al desarrollo.
+En el diagrama es posible evidenciar la implementación de los patrones de diseño MVVM, Repository y Service Adapter, en donde la mayoría de la implementación hasta ahora desarrollada está enfocada a Albums, Artistas (Performers). <br>
+
+Item | Funcionalidad 1 | Funcionalidad 2 | Funcionalidad 3
+-- | -- | -- | -- 
+Artistas | Listar artistas | Detalle artista | -
+Álbumes | Listar álbumes | Detalle álbum | Crear álbum
+Coleccionistas | Listar coleccionistas | Detalle coleccionista | Crear coleccionista
+
+<br>
+
+![image](https://user-images.githubusercontent.com/98714816/204403762-bad986c3-0927-4e6f-b909-fab9cebaa097.png)
+
 
 > **_NOTA:_** Se realizan modificaciones en el diagrama de paquetes. <br>
 Los diagrama de clases y componentes se mantienen consistentes con las nuevas implementaciones de código.
