@@ -54,7 +54,7 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 
 **2.5 Distribución de esfuerzo:** <br>
 
-![image](https://user-images.githubusercontent.com/98714816/204184206-9dcb9ec8-753b-4596-96e4-671ee4c3cfd3.png)
+![image](https://user-images.githubusercontent.com/98714816/204601000-c1a79de6-e64e-4d33-9622-596eab9a4459.png)
 
 ## Distribución de pruebas por HUs
 
