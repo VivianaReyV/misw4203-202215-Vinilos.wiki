@@ -165,3 +165,12 @@ Emulador: <br>
 
 
 > **_NOTA:_** Los vídeos de evidencia de las pruebas manuales se dejan en una carpeta compartida debido a las limitaciones de carga de archivos en github.
+
+<br><br>
+
+## Pruebas de accesibilidad
+Puede encontrar el reporte completo en https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Accesibilidad
+<br> <br>
+Se realizaron pruebas manuales navegando a través de la aplicación siguiendo los flujos correspondientes a las 8 historias de usuario. La navegación se realizó en dos etapas, una utilizando la aplicación *AccesibilityScanner* y otro utilizando el *TalkBack* del sistema. Durante estas pruebas se identificaron y corrigieron multiples aspectos que se encuentran en el [reporte de accesibilidad](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Accesibilidad).
+
+***
