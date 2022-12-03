@@ -119,10 +119,11 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 
 ## Pruebas de accesibilidad (AccessibilityScanner)
 
-Realizar pruebas de accesibilidad de forma manual con ayuda de la aplicación AcecsibilityScanner para identificar mejoras de accesibilidad sobre el sitio. <br>
-Adicional, realizar pruebas de forma manual implementando la aplicación del sistema *TalkBack* para identificar errores en la navegación guiada por voz.
+Realizar pruebas de accesibilidad de forma manual navegando sobre todo el sitio implementando aplicaciones para la identificación de mejoras de accesibilidad (navegación general sobre toda la aplicación/todas las historias):
+* AccesibilityScanner: identificar mejoras de accesibilidad sobre el sitio. <br>
+* TalkBack: Identificar errores en la navegación guiada por voz.
 
-<br><br><br>
+<br><br>
 > ### _Nota_
 _Pruebas de humo: Validación de las funcionalidades principales construidas en la versión anterior del sistema._
 _Pruebas de reconocimiento y exploración sistemática sobre toda la aplicación: Monkeys y Firebase test lab._
