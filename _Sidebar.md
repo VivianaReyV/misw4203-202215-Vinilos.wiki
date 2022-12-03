@@ -38,4 +38,6 @@
   * [Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Estrategia-de-Pruebas3)
   * [Resultados Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Resultados-Estrategia-de-Pruebas-Sprint3)
   * [Accesibilidad](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Accesibilidad)
+  * [Micro-Optimizaciones](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Micro-Optimizaciones2)
+  * [Perfilamiento](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Perfilamiento2)
 
