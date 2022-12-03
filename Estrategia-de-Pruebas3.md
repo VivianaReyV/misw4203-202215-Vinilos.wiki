@@ -4,7 +4,7 @@ En el presente documento se encuentra la estrategia de pruebas propuesta para la
 
 ## 1. Aplicación bajo pruebas
 **1.1 Nombre de la aplicación:** Vinilos <br>
-**1.2 Versión:** 2.0 <br>
+**1.2 Versión:** 3.0 <br>
 **1.3 Descripción:** Vinilos es una aplicación móvil que permite a un coleccionista guardar sus preferencias de álbumes musicales y artistas. Mediante el flujo de la aplicación es posible listar los álbumes, artistas y coleccionistas junto con el detalle de cada uno. También existen las funcionalidades de crear álbumes y coleccionistas. <br>
 **1.4 Funcionalidades core:**
 * Listar coleccionistas 
@@ -16,7 +16,7 @@ En el presente documento se encuentra la estrategia de pruebas propuesta para la
 * Crear coleccionista 
 * Crear álbum 
 
-**1.5 Arquitectura de la aplicación:** [Arquitectura App Vinilos](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Arquitectura2) <br>
+**1.5 Arquitectura de la aplicación:** [Arquitectura App Vinilos](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Arquitectura3) <br>
 **1.6 Modelo de GUI – Mocks:** [Mocks Figma - Vinilos](https://www.figma.com/file/bzmjCvTvudk3ZiDyUuTupE/Vinilos?node-id=0%3A1) <br>
 
 ## 2. Contexto de la estrategia de pruebas: 
@@ -66,9 +66,9 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 3. Verificar que se muestre el ítem de coleccionistas en el menú
 
 #### Pruebas manuales
-1. Verificación del ordenamiento de la lista, por nombre, de forma descendiente.
+1. Verificar que existe en el menú de navegación la opción de coleccionistas
 2. Verificar que existan los ítems de la lista y sus detalles
-3. Verificar que se muestre la imagen de perfil en un ítem
+3. Verificar que exista el botón de crear coleccionistas
 
 #### Pruebas de exploración sistemática
 1.  
@@ -101,6 +101,7 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 3. Intentar crear un coleccionista sin nombre.
 4. Intentar crear un coleccionista sin número telefónico.
 5. Intentar crear un coleccionista sin correo electrónico.
+6. Intentar crear un coleccionista con correo electrónico inválido.
 
 #### Pruebas manuales
 1. Crear un coleccionista con los campos correctos y verificar que sea creado y aparezca en la lista de coleccionistas.
@@ -118,4 +119,5 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 
 > ### _Nota_
 _Pruebas de humo: Validación de las funcionalidades principales construidas en la versión anterior del sistema._
+_Pruebas de reconocimiento y exploración sistemática sobre toda la aplicación: Monkeys y Firebase test lab._
 
