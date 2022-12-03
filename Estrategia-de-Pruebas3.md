@@ -113,7 +113,6 @@ Realizar pruebas de accesibilidad de forma manual navegando sobre todo el sitio 
 
 ## Pruebas de exploración sistemática (Firebase TestLab):
 Realizar pruebas de exploración sistemática con la aplicación *Firebase TestLab*, utilizando el APK de la aplicación en su versión `v3.0.0`. Esta aplicación nos entrega un reporte en el que se incluyen resultados de performance y accesibilidad de la aplicación. <br>
-Ver el resultado completo de la prueba en: https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/ExploracionSistematica
 
 <br><br>
 > ### _Nota_
