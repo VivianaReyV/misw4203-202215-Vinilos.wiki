@@ -173,4 +173,9 @@ Puede encontrar el reporte completo en https://github.com/VivianaReyV/misw4203-2
 <br> <br>
 Se realizaron pruebas manuales navegando a través de la aplicación siguiendo los flujos correspondientes a las 8 historias de usuario. La navegación se realizó en dos etapas, una utilizando la aplicación *AccesibilityScanner* y otro utilizando el *TalkBack* del sistema. Durante estas pruebas se identificaron y corrigieron multiples aspectos que se encuentran en el [reporte de accesibilidad](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Accesibilidad).
 
+## Pruebas de exploración sistemática (Firebase TestLab):
+Puede encontrar el reporte completo en https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/ExploracionSistematica
+<br> <br>
+Se creó un nuevo proyecto de Firebase y se ejecutó la prueba TestLab para un dispositivo *Pixel 5, API Level 30*, con una duración de 5 min 8 seg. Se identifican resultados y posibles mejoras de performance y accesibilidad que se incluyen en el reporte de [Exploración sistemática](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/ExploracionSistematica)
+
 ***
