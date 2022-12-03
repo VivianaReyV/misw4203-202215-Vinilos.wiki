@@ -110,7 +110,7 @@ Emulador: <br>
 
 ***
 
-### [HU06 Consultar la información detallada de un artista](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU06)
+### [HU02 - Crear un coleccionista](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU02)
 
 #### Pruebas automatizadas con Espresso (Apis de automatización)
 
