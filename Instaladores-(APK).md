@@ -12,5 +12,10 @@ En esta versión se puede acceder al listado de álbumes existentes y se pueden 
 En esta versión se incluye la consulta de información detallada de un álbum, consultar listado de artistas y consultar la información detallada de un artista. ([HU04](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU04), [HU05](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU05), [HU06](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU06)). <br>
 [Descargar aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/EhCbJcJ7JsRKmPSBECb4oXUBN0fXEY6tIUE18yh6yOTwVA?e=aoTAVQ)
 
+### Versión 3.0.0
+
+En esta versión se incluye el listado, detalle y creación de coleccionistas. ([HU02](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU02), [HU07](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU07), [HU08](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU08)). <br>
+[Descargar aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/lc_lopezs12_uniandes_edu_co/ElLmmLTsc4FAq4F-kgx_wO8BZMSiTPdrEB5z8qFfFBVajQ?e=2fOTEk)
+
 ***
 > **_NOTA:_** Descargar en el dispositivo móvil el archivo **app-debug.apk** y ejecutar. Es posible que el dispositivo le solicite configurar permisos de instalación ya que no es una aplicación firmada aún.
