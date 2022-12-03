@@ -70,10 +70,6 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 2. Verificar que existan los ítems de la lista y sus detalles
 3. Verificar que exista el botón de crear coleccionistas
 
-#### Pruebas de exploración sistemática
-1.  
-2. 
-3. 
 
 ### [HU08 Consultar la información detallada de un coleccionista](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU08)
 
@@ -88,10 +84,6 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 3. Verificar que se muestre la imagen de perfil del coleccionista o una imagen por defecto en caso de no tener una
 4. Verificar que al tocar la flecha de atrás regrese a la lista de coleccionistas
 
-#### Pruebas de exploración sistemática
-1.  
-2. 
-3. 
 
 ### [HU02 - Crear un coleccionista](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/HU02)
 
@@ -108,10 +100,6 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 2. Verificar que la opción "ir atrás" funcione antes de llenar el formulario.
 3. Crear un coleccionista con los campos correctos.
 
-#### Pruebas de exploración sistemática
-1.  
-2. 
-3. 
 
  *** 
 
@@ -122,6 +110,10 @@ A continuación, se presentan los requerimientos que se encuentran en la página
 Realizar pruebas de accesibilidad de forma manual navegando sobre todo el sitio implementando aplicaciones para la identificación de mejoras de accesibilidad (navegación general sobre toda la aplicación/todas las historias):
 * AccesibilityScanner: identificar mejoras de accesibilidad sobre el sitio. <br>
 * TalkBack: Identificar errores en la navegación guiada por voz.
+
+## Pruebas de exploración sistemática (Firebase TestLab):
+Realizar pruebas de exploración sistemática con la aplicación *Firebase TestLab*, utilizando el APK de la aplicación en su versión `v3.0.0`. Esta aplicación nos entrega un reporte en el que se incluyen resultados de performance y accesibilidad de la aplicación. <br>
+Ver el resultado completo de la prueba en: https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/ExploracionSistematica
 
 <br><br>
 > ### _Nota_
