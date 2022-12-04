@@ -173,25 +173,12 @@ Puede encontrar el reporte completo en https://github.com/VivianaReyV/misw4203-2
 <br> <br>
 Se realizaron pruebas manuales navegando a través de la aplicación siguiendo los flujos correspondientes a las 8 historias de usuario. La navegación se realizó en dos etapas, una utilizando la aplicación *AccesibilityScanner* y otro utilizando el *TalkBack* del sistema. Durante estas pruebas se identificaron y corrigieron multiples aspectos que se encuentran en el [reporte de accesibilidad](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Accesibilidad).<br>
 
-## Pruebas de reconocimiento (Android Monkey):
+## Pruebas de reconocimiento y exploración sistemática (Android Monkey y Firebase TestLab):
+Ver reporte completo para las pruebas de reconocimiento y de exploración sistemática en [[Exploración sistemática](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reconocimiento-y-Exploraci%C3%B3n-Sistem%C3%A1tica-(Android-Monkey-y-Firebase-TestLab))](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reconocimiento-y-Exploraci%C3%B3n-Sistem%C3%A1tica-(Android-Monkey-y-Firebase-TestLab))
+### Android Monkey
 Se realizan multiples ejecuciones con *Android Monkey* en las cuales se evidencia que debido a que la aplicación no requiere realizar operaciones de procesamiento grandes, y las peticiones al API se encuentran controladas, no se identifican errores que ocasionen que la aplicación se cierre o se bloquee. <br>
-La principal configuración para las pruebas fue: <br>
-`adb shell monkey -p com.example.vinilos -v --throttle 250 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 -s 1109 5000` <br>
-En donde:<br>
-* Se limita la prueba al paquete `-p com-example.vinilos`
-* Se utiliza un retraso entre events de 250ms `--throttle 250`, con el fin de poder identificar visualmente los eventos que se iban realizando en la aplicación
-* Porcentaje de eventos de navegación básicos en 0 `--pct-nav 0`
-* Porcentaje de eventos de navegación principales en 0 `--pct-majornav 0`
-* Porcentaje de eventos clave del sistema en 0 `--pct-syskeys 0`
-* Se realizan pruebas con diferentes semillas pero se graba la pantalla para la prueba con la semilla `-s 1109`
-* Se envían 5000 eventos
-<br>
-A continuación se presenta un vídeo de una de las ejecuciones de los monkeys:
 
-<br>
-## Pruebas de exploración sistemática (Firebase TestLab):
-Puede encontrar el reporte completo en https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/ExploracionSistematica
-<br> <br>
-Se creó un nuevo proyecto de Firebase y se ejecutó la prueba TestLab para un dispositivo *Pixel 5, API Level 30*, con una duración de 5 min 8 seg. Se identifican resultados y posibles mejoras de performance y accesibilidad que se incluyen en el reporte de [Exploración sistemática](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/ExploracionSistematica)
+### Firebase TestLab
+Se creó un nuevo proyecto de Firebase y se ejecutó la prueba TestLab para un dispositivo *Pixel 5, API Level 30*, con una duración de 5 min 8 seg. Se identifican resultados y posibles mejoras de performance y accesibilidad que se incluyen en el reporte
 
 ***
