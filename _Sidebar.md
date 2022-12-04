@@ -38,7 +38,7 @@
   * [Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Estrategia-de-Pruebas3)
   * [Resultados Estrategia de Pruebas](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Resultados-Estrategia-de-Pruebas-Sprint3)
   * [Accesibilidad](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Accesibilidad)
-  * [Exploración sistemática (Firebase TestLab)](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/ExploracionSistematica)
+  * [Reconocimiento y Exploración sistemática (Android monkey y Firebase TestLab)](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/ExploracionSistematica)
   * [Micro-Optimizaciones](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Micro-Optimizaciones2)
   * [Perfilamiento](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Perfilamiento2)
 
