@@ -23,7 +23,7 @@ Para el presente análisis las comparaciones de micro optimizaciones que se tien
 |Nexus 5X API 33|Nexus 5X API 33|
 |![image](https://user-images.githubusercontent.com/98714816/205445742-c7f95442-a860-4818-a3d4-30973462f965.png)| ![image](https://user-images.githubusercontent.com/98714816/205440030-b71301e6-988f-48b0-892e-208ebcb39945.png)
 |Xiaomi 2107113SG|Xiaomi 2107113SG|
-|---|<img width="1545" alt="Screen Shot 2022-12-04 at 4 57 25 PM" src="https://user-images.githubusercontent.com/16799843/205518111-1b0590dc-c89e-4d7b-ad4a-558e660d378d.png">|
+|<img width="1544" alt="Screen Shot 2022-12-04 at 5 08 20 PM" src="https://user-images.githubusercontent.com/16799843/205518416-e27de478-d0b6-4b7d-a38b-090f8903c3b8.png">|<img width="1545" alt="Screen Shot 2022-12-04 at 4 57 25 PM" src="https://user-images.githubusercontent.com/16799843/205518111-1b0590dc-c89e-4d7b-ad4a-558e660d378d.png">|
 
 <br><br>
 
@@ -57,9 +57,9 @@ Al igual que en consumo de CPU y Memoria, con micro optimizaciones se puede evid
 |Nexus 5X API 33|CPU|![image](https://user-images.githubusercontent.com/98714816/205445940-72ef2066-f3c9-47ab-b801-a97cbdada715.png)|![image](https://user-images.githubusercontent.com/98714816/205444576-30b3cfea-bc0a-46c4-b012-de375b172d65.png)|
 |Nexus 5X API 33|Memoria|![image](https://user-images.githubusercontent.com/98714816/205446141-cab219c3-7fb2-4b04-ad5b-e60cf994c609.png)|![image](https://user-images.githubusercontent.com/98714816/205444953-63e769c8-3a49-47be-b33a-51cae45d8b68.png)|
 |Nexus 5X API 33|Energía|![image](https://user-images.githubusercontent.com/98714816/205446290-112cedfb-ae97-41d8-8b8c-ec1d96f11ca2.png)|![image](https://user-images.githubusercontent.com/98714816/205445054-c6cfcc10-de20-472f-9272-121b1fb6125f.png)|
-|Xiaomi 2107113SG|CPU|---|<img width="1272" alt="Screen Shot 2022-12-04 at 4 58 35 PM" src="https://user-images.githubusercontent.com/16799843/205518081-8b9d8531-6f0c-4e23-9b61-1af62fa4256f.png">|
-|Xiaomi 2107113SG|Memoria|---|<img width="1299" alt="Screen Shot 2022-12-04 at 4 59 48 PM" src="https://user-images.githubusercontent.com/16799843/205518078-4846c62c-6e72-46a0-b651-1a40147a526d.png">|
-|Xiaomi 2107113SG|Energía|---|<img width="1536" alt="Screen Shot 2022-12-04 at 5 00 46 PM" src="https://user-images.githubusercontent.com/16799843/205518076-8c5a87d5-a360-4507-82ac-0c2fde607a63.png">|
+|Xiaomi 2107113SG|CPU|<img width="1273" alt="Screen Shot 2022-12-04 at 5 08 46 PM" src="https://user-images.githubusercontent.com/16799843/205518367-ac4c67df-3f85-4d1c-91aa-f8a58d30c7d3.png">|<img width="1272" alt="Screen Shot 2022-12-04 at 4 58 35 PM" src="https://user-images.githubusercontent.com/16799843/205518081-8b9d8531-6f0c-4e23-9b61-1af62fa4256f.png">|
+|Xiaomi 2107113SG|Memoria|<img width="1272" alt="Screen Shot 2022-12-04 at 5 09 06 PM" src="https://user-images.githubusercontent.com/16799843/205518360-ba409642-a8f7-4b03-b43c-9fda5bcdef4b.png">|<img width="1299" alt="Screen Shot 2022-12-04 at 4 59 48 PM" src="https://user-images.githubusercontent.com/16799843/205518078-4846c62c-6e72-46a0-b651-1a40147a526d.png">|
+|Xiaomi 2107113SG|Energía|<img width="1408" alt="Screen Shot 2022-12-04 at 5 09 22 PM" src="https://user-images.githubusercontent.com/16799843/205518356-7a9b73dc-53ab-4db8-a92f-9b606393bf70.png">|<img width="1536" alt="Screen Shot 2022-12-04 at 5 00 46 PM" src="https://user-images.githubusercontent.com/16799843/205518076-8c5a87d5-a360-4507-82ac-0c2fde607a63.png">|
 
 <br><br>
 
