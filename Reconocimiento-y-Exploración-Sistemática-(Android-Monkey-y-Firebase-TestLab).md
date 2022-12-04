@@ -13,6 +13,10 @@ En donde:<br>
 <br>
 A continuación se presenta un vídeo de una de las ejecuciones de los monkeys:
 
+https://user-images.githubusercontent.com/16799843/205475030-cc50af0a-b0a7-4903-84b5-881194ed4852.mp4
+
+<br>
+
 ## Firebase TestLab
 Se realizan pruebas de exploración sistemática utilizando la aplicación Firebase TestLab de google. La prueba se realiza para un dispositivo **Pixel 5 Api level 30*** con una duración de 5 minutos y 8 segundos. <br>
 El resultado final de la prueba fue exitoso con la realización de 249 acciones para 25 pantallas. <br><br>
