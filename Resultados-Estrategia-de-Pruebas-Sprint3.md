@@ -174,7 +174,7 @@ Puede encontrar el reporte completo en https://github.com/VivianaReyV/misw4203-2
 Se realizaron pruebas manuales navegando a través de la aplicación siguiendo los flujos correspondientes a las 8 historias de usuario. La navegación se realizó en dos etapas, una utilizando la aplicación *AccesibilityScanner* y otro utilizando el *TalkBack* del sistema. Durante estas pruebas se identificaron y corrigieron multiples aspectos que se encuentran en el [reporte de accesibilidad](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Accesibilidad).<br>
 
 ## Pruebas de reconocimiento y exploración sistemática (Android Monkey y Firebase TestLab):
-Ver reporte completo para las pruebas de reconocimiento y de exploración sistemática en [[Exploración sistemática](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reconocimiento-y-Exploraci%C3%B3n-Sistem%C3%A1tica-(Android-Monkey-y-Firebase-TestLab))](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reconocimiento-y-Exploraci%C3%B3n-Sistem%C3%A1tica-(Android-Monkey-y-Firebase-TestLab))
+Ver reporte completo para las pruebas de reconocimiento y de exploración sistemática en https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Reconocimiento-y-Exploraci%C3%B3n-Sistem%C3%A1tica-(Android-Monkey-y-Firebase-TestLab)
 ### Android Monkey
 Se realizan multiples ejecuciones con *Android Monkey* en las cuales se evidencia que debido a que la aplicación no requiere realizar operaciones de procesamiento grandes, y las peticiones al API se encuentran controladas, no se identifican errores que ocasionen que la aplicación se cierre o se bloquee. <br>
 
