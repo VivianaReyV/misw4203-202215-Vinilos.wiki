@@ -116,6 +116,13 @@ Realizar pruebas de accesibilidad de forma manual navegando sobre todo el sitio 
 
 * Realizar pruebas de exploración sistemática con la aplicación *Firebase TestLab*, utilizando el APK de la aplicación en su versión `v3.0.0`. Esta aplicación nos entrega un reporte en el que se incluyen resultados de performance y accesibilidad de la aplicación. <br>
 
+## Pruebas de desempeño:
+Para la realización de pruebas de desempeño se ejecutan perfilamientos de la aplicación en dos momentos y se ejecuta un análisis comparativo que permita evidenciar los cambios en cuanto a progreso del rendimiento de la aplicación:
+1. Antes de implementar micro-optimizaciones a la aplicación
+2. Después de implementar micro-optimizaciones a la aplicación
+
+Las micro-optimizaciones implementadas se encuentran [aquí](https://github.com/VivianaReyV/misw4203-202215-Vinilos/wiki/Micro-Optimizaciones2).  En base a estas micro-optimizaciones se espera encontrar mejoras notorias en el desempeño de la aplicación que incluyan disminución de consumo de memoria y energía, y aumento de rendimiento de la CPU.
+
 <br><br>
 > ### _Nota_
 _Pruebas de humo: Validación de las funcionalidades principales construidas en la versión anterior del sistema._
