@@ -1,3 +1,19 @@
+## Android Monkey
+Se realizan multiples ejecuciones con *Android Monkey* en las cuales se evidencia que debido a que la aplicación no requiere realizar operaciones de procesamiento grandes, y las peticiones al API se encuentran controladas, no se identifican errores que ocasionen que la aplicación se cierre o se bloquee. <br>
+La principal configuración para las pruebas fue: <br>
+`adb shell monkey -p com.example.vinilos -v --throttle 250 --pct-nav 0 --pct-majornav 0 --pct-syskeys 0 -s 1109 5000` <br>
+En donde:<br>
+* Se limita la prueba al paquete `-p com-example.vinilos`
+* Se utiliza un retraso entre events de 250ms `--throttle 250`, con el fin de poder identificar visualmente los eventos que se iban realizando en la aplicación
+* Porcentaje de eventos de navegación básicos en 0 `--pct-nav 0`
+* Porcentaje de eventos de navegación principales en 0 `--pct-majornav 0`
+* Porcentaje de eventos clave del sistema en 0 `--pct-syskeys 0`
+* Se realizan pruebas con diferentes semillas pero se graba la pantalla para la prueba con la semilla `-s 1109`
+* Se envían 5000 eventos
+<br>
+A continuación se presenta un vídeo de una de las ejecuciones de los monkeys:
+
+## Firebase TestLab
 Se realizan pruebas de exploración sistemática utilizando la aplicación Firebase TestLab de google. La prueba se realiza para un dispositivo **Pixel 5 Api level 30*** con una duración de 5 minutos y 8 segundos. <br>
 El resultado final de la prueba fue exitoso con la realización de 249 acciones para 25 pantallas. <br><br>
 <img width="678" alt="Screen Shot 2022-12-03 at 12 56 39 PM" src="https://user-images.githubusercontent.com/16799843/205455018-1274d12f-5c28-4dfd-afac-6a0c3829b715.png">
