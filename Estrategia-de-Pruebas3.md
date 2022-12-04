@@ -111,11 +111,10 @@ Realizar pruebas de accesibilidad de forma manual navegando sobre todo el sitio 
 * AccesibilityScanner: identificar mejoras de accesibilidad sobre el sitio. <br>
 * TalkBack: Identificar errores en la navegación guiada por voz.
 
-## Pruebas de reconocimiento (Android Monkey):
-Realizar pruebas de reconocimiento con *Android Monkey*. Realizar multiples ejecuciones con diferentes parámetros de configuración para determinar posibles errores en la aplicación relacionados con navegación, excepciones de seguridad, timeouts, y cualquier tipo de error que ocasione que la aplicación se cierre. <br>
+## Pruebas de reconocimiento y exploración sistemática (Android Monkey y Firebase TestLab):
+* Realizar pruebas de reconocimiento con *Android Monkey*. Realizar multiples ejecuciones con diferentes parámetros de configuración para determinar posibles errores en la aplicación relacionados con navegación, excepciones de seguridad, timeouts, y cualquier tipo de error que ocasione que la aplicación se cierre. <br>
 
-## Pruebas de exploración sistemática (Firebase TestLab):
-Realizar pruebas de exploración sistemática con la aplicación *Firebase TestLab*, utilizando el APK de la aplicación en su versión `v3.0.0`. Esta aplicación nos entrega un reporte en el que se incluyen resultados de performance y accesibilidad de la aplicación. <br>
+* Realizar pruebas de exploración sistemática con la aplicación *Firebase TestLab*, utilizando el APK de la aplicación en su versión `v3.0.0`. Esta aplicación nos entrega un reporte en el que se incluyen resultados de performance y accesibilidad de la aplicación. <br>
 
 <br><br>
 > ### _Nota_
