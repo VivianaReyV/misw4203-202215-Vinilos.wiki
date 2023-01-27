@@ -3,10 +3,12 @@
 ### Integrantes:
 | Nombre  | Correo | Perfil  | 
 |---|---|---|
-| Zaray Viviana Rey (**líder**)  | z.rey@uniandes.edu.co  |   |
+| Zaray Viviana Rey (**líder**)  | z.rey@uniandes.edu.co  | Ingeniera de sistemas de la Universidad Industrial de Santander (2018), con habilidades en programación sobre Html, JS y CSS. Además de aptitudes en organización, planeación, comunicación y trabajo en equipo. Actualmente me desempeño como Analista de diseño y desarrollo en una empresa líder en Retail Digital en Colombia. |
 | Lizeth Carolina López Santana  | lc.lopezs12@uniandes.edu.co  |   |
 | Jeyson Andrés Vega Romero  | ja.vegar1@uniandes.edu.co  |   |
 | Erik Daniel Bernal Chia  | ed.bernalc1@uniandes.edu.co  |   |
+
+<br>
 
 ### Reglas:
 1. El día domingo de cada semana se organizarán los horarios de trabajo de la semana siguiente teniendo en cuenta las entregas y actividades de la semana. Estos horarios están basados de común acuerdo para sean en la noche entre lun-vie, y en el día durante sab-dom.
