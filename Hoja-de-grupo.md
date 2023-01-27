@@ -6,7 +6,7 @@
 | Zaray Viviana Rey (**líder**)  | z.rey@uniandes.edu.co  | Ingeniera de sistemas de la Universidad Industrial de Santander (2018), con habilidades en programación sobre Html, JS y CSS. Además de aptitudes en organización, planeación, comunicación y trabajo en equipo. Actualmente me desempeño como Analista de diseño y desarrollo en una empresa líder en Retail Digital en Colombia. |
 | Lizeth Carolina López Santana  | lc.lopezs12@uniandes.edu.co  |   |
 | Jeyson Andrés Vega Romero  | ja.vegar1@uniandes.edu.co  |   |
-| Erik Daniel Bernal Chia  | ed.bernalc1@uniandes.edu.co  |   |
+| Erik Daniel Bernal Chia  | ed.bernalc1@uniandes.edu.co  |Ingeniero en Mecatrónica de la Universidad Militar Nueva Granada (2017), con experiencia en desarrollo de software, integrando tecnologías que abarcan desde el manejo de base de datos hasta la interfaz de usuario. Persona con amplio razonamiento abstracto, alta adaptabilidad a las diferentes estructuras de negocio que sean presentadas, de rápido aprendizaje, autodidacta en la mayoría de las herramientas informáticas que sean presentadas y con capacidad de proponer nuevas ideas que ayuden al mejoramiento continuo y a la innovación del área de trabajo. Profesional con habilidades en desarrollo de software basadas en lenguajes de medio y alto nivel, conocimientos y experiencia en C#, .NET Framework, .NET core, JavaScript, TypeScript, HTML, SQL, AngularTS, protocolos de comunicación WCF y Rest; con manejo de modelos de arquitectura como MVC, servicio-repositorio, DDD e inyección de dependencias.   |
 
 <br>
 
